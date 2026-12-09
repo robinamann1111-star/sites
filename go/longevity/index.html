@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="theme-color" content="#0A0F1E"><title>The Longevity Protocol | BiohackingHQ</title>
+<style>
+:root{--navy:#0A0F1E;--card:#111a30;--gold:#FFC74A;--gold2:#FFE08A;--txt:#F4F1EA;--mut:#9AA3B8}
+*{box-sizing:border-box}html,body{margin:0;background:var(--navy);color:var(--txt);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:420px;margin:0 auto;padding:28px 20px 40px;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.mk{font-size:12px;letter-spacing:.28em;color:var(--gold);font-weight:700;margin:0 0 14px}
+h1{font-size:24px;line-height:1.2;margin:0 0 8px}p{margin:0 0 18px;color:var(--mut)}
+.b{display:block;width:100%;text-align:center;text-decoration:none;border-radius:12px;padding:16px 14px;font-weight:700;font-size:17px;margin:0 0 12px}
+.p{background:var(--gold);color:var(--navy)}.s{border:1px solid #2a3554;color:var(--txt);font-weight:600;font-size:15px}
+ol{margin:6px 0 18px;padding:14px 16px 14px 34px;background:var(--card);border-radius:12px;color:var(--txt)}li{margin:4px 0}
+b.g{color:var(--gold2)}small{color:var(--mut);font-size:12px}
+#x{display:none}.ia #x{display:block}.ia #n{display:none}
+</style></head><body><main>
+<div class="mk">BIOHACKINGHQ</div>
+<div id="n"><h1>Opening The Longevity Protocol...</h1><p>One second.</p><a class="b p" id="go" href="https://biohackinghq.gumroad.com/l/longevity-protocol">Continue</a></div>
+<div id="x"><h1>The Longevity Protocol</h1>
+<p id="why">Instagram's built-in browser often blocks Apple Pay and Google Pay. Open this in your browser to check out in seconds.</p>
+<a class="b p" id="ext" href="https://biohackinghq.gumroad.com/l/longevity-protocol">Open in Safari to pay with Apple Pay</a>
+<ol id="steps"></ol>
+<a class="b s" id="here" href="https://biohackinghq.gumroad.com/l/longevity-protocol">Continue here instead</a>
+<small id="ft">Same page, same price. The browser just makes paying easier.</small></div>
+<noscript><a class="b p" href="https://biohackinghq.gumroad.com/l/longevity-protocol">Continue</a></noscript>
+</main>
+<script>
+(function(){
+var BASE="https://biohackinghq.gumroad.com/l/longevity-protocol",CAMP="longevity";
+var ua=navigator.userAgent||"",q=location.search.replace(/^\?/,"");
+var inapp=/Instagram|FBAN|FBAV|FB_IAB|FBIOS|musical_ly|BytedanceWebview/i.test(ua);
+var android=/Android/i.test(ua);
+var ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+function url(tag){
+ var p=new URLSearchParams(q);
+ if(!p.get("utm_source"))p.set("utm_source",/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)?"facebook":"instagram");
+ if(!p.get("utm_medium"))p.set("utm_medium","dm");
+ if(!p.get("utm_campaign"))p.set("utm_campaign",CAMP);
+ p.set("utm_content",tag);
+ return BASE+(BASE.indexOf("?")<0?"?":"&")+p.toString();
+}
+function $(i){return document.getElementById(i)}
+if(!inapp){var u=url("bridge_direct");$("go").href=u;location.replace(u);return;}
+document.documentElement.className="ia";
+var here=url("bridge_inapp_stay");$("here").href=here;
+if(android){
+ var dest=url("bridge_android_chrome"),hp=dest.replace(/^https:\/\//,"");
+ var it="intent://"+hp+"#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(here)+";end";
+ $("ext").href=it;$("ext").textContent="Open in Chrome to pay with Google Pay";
+ $("steps").innerHTML="<li>Tap <b class=g>&#8942;</b> (top right)</li><li>Tap <b class=g>Open in Chrome</b></li><li>Pay with <b class=g>Google Pay</b>, PayPal or card</li>";
+ location.href=it;
+}else if(ios){
+ var s=url("bridge_ios_safari").replace(/^https:\/\//,"x-safari-https://");
+ $("ext").href=s;
+ $("steps").innerHTML="<li>Tap <b class=g>&middot;&middot;&middot;</b> (top right)</li><li>Tap <b class=g>Open in external browser</b></li><li>Pay with <b class=g>Apple Pay</b>, PayPal or card</li>";
+ setTimeout(function(){location.href=s},60);
+}else{
+ $("ext").href=here;$("ext").textContent="Continue";$("steps").style.display="none";
+}
+})();
+</script></body></html>
