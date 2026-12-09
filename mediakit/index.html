@@ -129,6 +129,19 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:68px
 .cta .row{justify-content:center}
 footer{padding:26px 0;font-size:14px;color:var(--c50)}
 footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:44px;max-width:900px}
+.num{background:var(--ch);border:1px solid var(--c06);border-radius:20px;padding:26px 28px}
+.num .an{font-size:72px;color:var(--gold);text-shadow:0 0 30px rgba(255,199,74,.25)}
+.num p{color:var(--c70);margin-top:8px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.kahn{background:var(--ch);border:1px solid rgba(255,199,74,.3);border-radius:22px;padding:30px;box-shadow:0 30px 70px -40px rgba(255,199,74,.35)}
+.kahn h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:34px;line-height:1;margin:10px 0 12px}
+.kahn p{color:var(--c70)}
+.type{font-weight:700;font-size:13px;color:var(--gold);letter-spacing:.02em}
+.partners{margin-top:44px;display:grid;grid-template-columns:auto 1fr 1fr;gap:18px 30px;align-items:center;padding:22px 24px;background:var(--ch);border-radius:16px;border-left:3px solid var(--gold)}
+.partners div b{display:block;font-size:18px}.partners div span{color:var(--c70);font-size:15px}
+.safe{margin-top:18px;color:var(--c70);font-size:15.5px;max-width:60em}.safe b{color:var(--cream)}
+@media (max-width:900px){.nums,.split{grid-template-columns:1fr}.partners{grid-template-columns:1fr}.num .an{font-size:56px}}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.track,.chip,.tag i{animation:none}.bar .t i{transition:none}html{scroll-behavior:auto}}
@@ -137,7 +150,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <body>
 <nav><div class="w">
   <a class="logo" href="#top"><img src="img/avatar.jpg" alt="">Biohacking HQ</a>
-  <div class="links"><a href="#profile">The page</a><a href="#proof">Proof</a><a href="#audience">Audience</a><a href="#how">How it works</a></div>
+  <div class="links"><a href="#profile">The page</a><a href="#proof">Proof</a><a href="#results">Results</a><a href="#audience">Audience</a><a href="#how">How it works</a></div>
   <a class="btn b-gold" href="../book/" style="padding:11px 20px;font-size:15px">Book a call</a>
 </div></nav>
 
@@ -179,16 +192,16 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <div><div class="h">biohackinghq_</div><div class="nm">Fat Loss | Hormones | Longevity</div></div></div>
     <div class="bio"><span>What top doctors say about your health, explained.</span><span>One of the fastest-growing health pages.</span><span>👇 DM me JOIN for the free weekly breakdown</span></div>
     <a class="follow" href="https://www.instagram.com/biohackinghq_/" target="_blank" rel="noopener">Follow on Instagram</a>
-    <div class="grid9">
-      <a href="https://www.instagram.com/p/Dgu30lGFFAv/" target="_blank" rel="noopener"><img src="img/g_Dgu30lGFFAv.jpg" alt="Post: 5 foods that clear toxins" loading="lazy"></a>
-      <a href="https://www.instagram.com/reel/DguzVWgP8u0/" target="_blank" rel="noopener"><img src="img/g_DguzVWgP8u0.jpg" alt="Reel: Dr. Andrew Huberman on cravings" loading="lazy"></a>
-      <a href="https://www.instagram.com/reel/DguwUaVh09p/" target="_blank" rel="noopener"><img src="img/g_DguwUaVh09p.jpg" alt="Reel: Dr. Bryan Ardis on magnesium" loading="lazy"></a>
-      <a href="https://www.instagram.com/p/DgucBMAlorf/" target="_blank" rel="noopener"><img src="img/g_DgucBMAlorf.jpg" alt="Post: 108-year-old doctor" loading="lazy"></a>
-      <a href="https://www.instagram.com/p/DguPBmpES9_/" target="_blank" rel="noopener"><img src="img/g_DguPBmpES9_.jpg" alt="Post: plastic in the brain" loading="lazy"></a>
-      <a href="https://www.instagram.com/p/DguEuxFFvNv/" target="_blank" rel="noopener"><img src="img/g_DguEuxFFvNv.jpg" alt="Post: colon cancer under 50" loading="lazy"></a>
-      <a href="https://www.instagram.com/p/Dgt6f0MkSjU/" target="_blank" rel="noopener"><img src="img/g_Dgt6f0MkSjU.jpg" alt="Post: sourdough" loading="lazy"></a>
-      <a href="https://www.instagram.com/p/Dgt1Vb-lvDG/" target="_blank" rel="noopener"><img src="img/g_Dgt1Vb-lvDG.jpg" alt="Post: banana and black pepper" loading="lazy"></a>
-      <a href="https://www.instagram.com/p/DgtwIZyEXw7/" target="_blank" rel="noopener"><img src="img/g_DgtwIZyEXw7.jpg" alt="Post: lab-grown meat" loading="lazy"></a>
+    <div class="grid9" id="grid9" aria-label="The 9 newest carousels on @biohackinghq_">
+      <a href="https://www.instagram.com/p/Dgu-aElFPxB/" target="_blank" rel="noopener"><img src="img/grid/Dgu-aElFPxB.jpg" alt="Carousel: 5 clove combinations" loading="lazy"></a>
+      <a href="https://www.instagram.com/p/Dgu30lGFFAv/" target="_blank" rel="noopener"><img src="img/grid/Dgu30lGFFAv.jpg" alt="Carousel: 5 foods that clear toxins" loading="lazy"></a>
+      <a href="https://www.instagram.com/p/DgucBMAlorf/" target="_blank" rel="noopener"><img src="img/grid/DgucBMAlorf.jpg" alt="Carousel: the 108-year-old doctor" loading="lazy"></a>
+      <a href="https://www.instagram.com/p/DguPBmpES9_/" target="_blank" rel="noopener"><img src="img/grid/DguPBmpES9_.jpg" alt="Carousel: plastic in the brain" loading="lazy"></a>
+      <a href="https://www.instagram.com/p/DguEuxFFvNv/" target="_blank" rel="noopener"><img src="img/grid/DguEuxFFvNv.jpg" alt="Carousel: colon cancer under 50" loading="lazy"></a>
+      <a href="https://www.instagram.com/p/Dgt6f0MkSjU/" target="_blank" rel="noopener"><img src="img/grid/Dgt6f0MkSjU.jpg" alt="Carousel: sourdough" loading="lazy"></a>
+      <a href="https://www.instagram.com/p/Dgt1Vb-lvDG/" target="_blank" rel="noopener"><img src="img/grid/Dgt1Vb-lvDG.jpg" alt="Carousel: banana and black pepper" loading="lazy"></a>
+      <a href="https://www.instagram.com/p/DgtwIZyEXw7/" target="_blank" rel="noopener"><img src="img/grid/DgtwIZyEXw7.jpg" alt="Carousel: lab-grown meat" loading="lazy"></a>
+      <a href="https://www.instagram.com/p/Dgtkeb1DZnc/" target="_blank" rel="noopener"><img src="img/grid/Dgtkeb1DZnc.jpg" alt="Carousel: toe raises before bed" loading="lazy"></a>
     </div>
   </div>
 </div></section>
@@ -242,6 +255,29 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </div></section>
 
+<section class="sec" id="results" style="padding-top:0"><div class="w">
+  <h2 class="an rv">What a comment keyword does.</h2>
+  <p class="intro rv">Every post ends with one word to comment. Whoever comments gets a link by DM, automatically. One week of that on @biohackinghq_:</p>
+  <div class="nums">
+    <div class="num rv"><span class="an">3,700+</span><p>automated DMs sent by comment keywords</p></div>
+    <div class="num rv"><span class="an">429</span><p>people clicked a link inside those DMs</p></div>
+  </div>
+  <p class="src rv">As of Dec 2026: InstantDM dashboard for @biohackinghq_, one week (2 to 9 Dec 2026).</p>
+</div></section>
+
+<section class="sec" id="clinicians" style="padding-top:0"><div class="w">
+  <div class="split">
+    <div class="rv"><span class="type">FOR CLINICIANS AND PODCAST HOSTS</span>
+      <h2 class="an" style="margin-top:12px">Podcast clips, credited to you.</h2>
+      <p class="intro">We cut the strongest moment from your episode, you approve it, and it runs on @biohackinghq_ with your name and show on screen.</p></div>
+    <article class="kahn rv">
+      <span class="type">PODCAST COLLAB, DEC 2026</span>
+      <h3>Dr. Joel Kahn, Heart Doc VIP</h3>
+      <p>We cut a clip from his episode on stents and bypass surgery. He approved it, and it runs on @biohackinghq_ credited to him and his show, with a comment keyword that DMs viewers a link to his podcast.</p>
+    </article>
+  </div>
+</div></section>
+
 <section class="sec" id="audience" style="padding-top:0"><div class="w">
   <h2 class="an rv">Where the followers are.</h2>
   <p class="intro rv">English-speaking and health-first. Half of the audience is in the US.</p>
@@ -260,7 +296,11 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <div class="step rv"><span class="n">2</span><h3>Keyword DM</h3><p>Everyone who comments the keyword gets your link by DM, so you see clicks, not just views.</p></div>
     <div class="step rv"><span class="n">3</span><h3>Real numbers</h3><p>Instagram Insights screenshots within 10 days: views, reach, saves, shares and DMs sent.</p></div>
   </div>
-  <p class="past rv">Past brand work: Longevity Farms, 10 product clips on @biohackinghq_.</p>
+  <div class="partners rv"><span class="type">PAST PARTNERS</span>
+    <div><b>Longevity Farms</b><span>10 product clips on @biohackinghq_, Nov 2026</span></div>
+    <div><b>Certified Pep</b><span>3 sponsored posts, 2026</span></div>
+  </div>
+  <p class="safe rv"><b>Brand safety.</b> No medical or cure claims for any product. Every partner post carries Instagram's Paid partnership label. We only take brands that fit a health-first audience, and we approve the fit before anything is made.</p>
 </div></section>
 
 <section class="cta"><div class="w">
@@ -277,6 +317,8 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add('in');
     el.querySelectorAll('[data-count]').forEach(count);el.querySelectorAll('[data-w]').forEach(function(i){i.style.width=i.dataset.w+'%'});io.unobserve(el)})},{threshold:.15});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  fetch('carousels.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){var g=document.getElementById('grid9');if(!g||!d.posts)return;
+    g.innerHTML=d.posts.slice(0,9).map(function(p){return '<a href="https://www.instagram.com/p/'+p.code+'/" target="_blank" rel="noopener"><img src="img/grid/'+p.code+'.jpg" alt="'+(p.alt||'Carousel on @biohackinghq_').replace(/"/g,'')+'" loading="lazy"></a>'}).join('')}).catch(function(){});
 })();
 </script>
 </body></html>
