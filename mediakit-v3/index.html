@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BiohackingHQ Media Kit (preview v3)</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="BiohackingHQ (@biohackinghq_): 198K+ followers, 2.4M views in the last 30 days. Real posts, real numbers.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1B3A;--gold:#FFC74A;--white:#FFFFFF;--n70:rgba(11,27,58,.72);--n12:rgba(11,27,58,.12);--n06:rgba(11,27,58,.06);--w70:rgba(255,255,255,.74);--w14:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--navy);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.w{max-width:1180px;margin:0 auto;padding:0 28px}
+.an{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.b-navy{background:var(--navy);color:var(--white);box-shadow:0 12px 30px -12px rgba(11,27,58,.55)}
+.b-gold{background:var(--gold);color:var(--navy);box-shadow:0 12px 34px -12px rgba(255,199,74,.9)}
+.b-line{border:2px solid var(--n12);color:var(--navy)}
+.b-wline{border:2px solid var(--w14);color:var(--white)}
+.tag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:15px;padding:7px 14px;border-radius:4px}
+.src{font-size:13px;color:var(--n70);margin-top:22px}
+.dark .src{color:var(--w70)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--n06)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none}
+.logo i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);font:800 12px/1 Inter,sans-serif;font-style:normal;color:var(--navy)}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600;color:var(--n70)}
+.links a{text-decoration:none}.links a:hover{color:var(--navy)}
+/* hero */
+.hero{padding:70px 0 90px;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(56px,7.4vw,104px);margin:22px 0 22px}
+.hero p.lead{font-size:20px;color:var(--n70);max-width:30em;margin-bottom:30px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.stage{position:relative;height:600px}
+.card{position:absolute;border-radius:18px;overflow:hidden;background:var(--navy);box-shadow:0 30px 70px -30px rgba(11,27,58,.6);text-decoration:none;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card:hover{transform:translateY(-6px) rotate(0deg)!important}
+.card.reel{width:270px;left:8%;top:10px;transform:rotate(-4deg);aspect-ratio:9/16}
+.card.caro{width:300px;right:0;top:130px;transform:rotate(3deg);aspect-ratio:4/5}
+.card img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;display:grid;place-items:center}
+.play span{width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.play span:after{content:"";border-left:18px solid var(--navy);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.chip{position:absolute;z-index:3;background:var(--white);color:var(--navy);border-radius:14px;padding:12px 16px;box-shadow:0 18px 40px -16px rgba(11,27,58,.45);font-size:14px;line-height:1.3;animation:float 6s ease-in-out infinite}
+.chip b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:26px;letter-spacing:.01em}
+.chip .g{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:6px}
+.chip.c1{left:0;bottom:120px}.chip.c2{right:4%;top:40px;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-10px)}}
+/* stats */
+.dark{background:var(--navy);color:var(--white)}
+.stats{padding:54px 0}
+.stats .w{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:6px 26px;border-left:1px solid var(--w14)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat .an{font-size:60px;color:var(--gold)}
+.stat small{display:block;color:var(--w70);font-size:15px;margin-top:6px}
+/* section */
+.sec{padding:104px 0}
+.sec h2{font-size:clamp(42px,5.4vw,76px);max-width:15ch}
+.sec .intro{font-size:19px;color:var(--n70);max-width:34em;margin-top:16px}
+.dark .intro{color:var(--w70)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+/* marquee */
+.marquee{margin-top:48px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;gap:18px;width:max-content;animation:slide 46s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track a{width:240px;flex:none;border-radius:14px;overflow:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.track a:hover{transform:translateY(-8px);box-shadow:0 24px 40px -18px rgba(11,27,58,.55)}
+.track img{aspect-ratio:4/5;object-fit:cover;width:100%}
+@keyframes slide{to{transform:translateX(calc(-50% - 9px))}}
+/* proof */
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:52px}
+.pc{border:1px solid var(--n12);border-radius:22px;padding:22px;display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:start;transition:box-shadow .4s,transform .4s}
+.pc:hover{box-shadow:0 30px 60px -34px rgba(11,27,58,.45);transform:translateY(-4px)}
+.pc .media{position:relative;border-radius:14px;overflow:hidden;background:var(--navy)}
+.pc.reelc .media img{aspect-ratio:9/16;object-fit:cover}
+.pc.caroc .media img{aspect-ratio:4/5;object-fit:cover}
+.pc .type{font-weight:700;font-size:14px;color:var(--n70)}
+.pc h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:30px;line-height:1;margin:8px 0 14px}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-bottom:18px}
+.kv b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:32px;line-height:1}
+.kv span{font-size:13px;color:var(--n70)}
+.pc .go{font-weight:700;font-size:15px;text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:2px}
+.pc p.note{font-size:14px;color:var(--n70);margin-bottom:16px}
+/* momentum */
+.mom .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;border-top:1px solid var(--w14)}
+.mom .grid div{padding:24px 20px 0 0}
+.mom .an{font-size:68px;color:var(--white)}
+.mom small{color:var(--w70);font-size:15px}
+.mom .reach{margin-top:52px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;max-width:860px}
+.mom .reach .an{font-size:96px;color:var(--gold)}
+.mom .reach p{font-size:18px;color:var(--w70)}
+/* audience */
+.bars{margin-top:46px;display:grid;gap:18px;max-width:900px}
+.bar{display:grid;grid-template-columns:210px 1fr 64px;gap:18px;align-items:center}
+.bar .lab{font-weight:600}
+.bar .t{height:16px;border-radius:999px;background:var(--n06);overflow:hidden}
+.bar .t i{display:block;height:100%;width:0;background:var(--navy);border-radius:999px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bar.us .t i{background:var(--gold)}
+.bar .v{font-family:Anton,sans-serif;font-size:28px;text-align:right}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:52px}
+.step .n{font-family:Anton,sans-serif;font-size:96px;line-height:.9;color:var(--gold)}
+.step h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:30px;margin:14px 0 8px}
+.step p{color:var(--n70)}
+.past{margin-top:44px;padding:18px 22px;border-left:4px solid var(--gold);background:var(--n06);font-size:16px}
+/* cta */
+.cta{padding:110px 0;text-align:center}
+.cta h2{font-size:clamp(48px,7vw,100px);max-width:none}
+.cta p{font-size:20px;color:var(--w70);margin:18px 0 34px}
+.cta .row{justify-content:center}
+footer{padding:26px 0;font-size:14px;color:var(--n70)}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.track,.chip{animation:none}.bar .t i{transition:none}html{scroll-behavior:auto}}
+@media (max-width:900px){.links{display:none}.hero .w{grid-template-columns:1fr}.stage{height:520px;max-width:420px;margin:0 auto;width:100%}.card.reel{width:220px;left:0}.card.caro{width:240px}.stats .w{grid-template-columns:1fr 1fr;gap:26px 0}.stat:nth-child(3){border-left:0;padding-left:0}.proof,.steps{grid-template-columns:1fr}.pc{grid-template-columns:140px 1fr}.mom .grid{grid-template-columns:1fr 1fr;gap:18px 0}.mom .an{font-size:52px}.mom .reach{grid-template-columns:1fr}.bar{grid-template-columns:120px 1fr 50px}.track a{width:180px}}
+</style></head>
+<body>
+<nav><div class="w">
+  <a class="logo" href="#top"><i>BHQ</i>Biohacking HQ</a>
+  <div class="links"><a href="#proof">Proof</a><a href="#momentum">Momentum</a><a href="#audience">Audience</a><a href="#how">How it works</a></div>
+  <a class="btn b-navy" href="../book/" style="padding:11px 20px;font-size:15px">Book a call</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="w">
+  <div class="rv">
+    <span class="tag">Approaching 200K followers fast</span>
+    <h1 class="an">The health page people save and send.</h1>
+    <p class="lead">@biohackinghq_ turns named experts and checkable facts into reels and carousels for a health-first audience in the US, Canada, UK and Australia.</p>
+    <div class="row"><a class="btn b-navy" href="../book/">Book a 20-min intro call</a><a class="btn b-line" href="mailto:robin.amann1111@gmail.com?subject=BiohackingHQ%20partnership">Email Robin</a></div>
+  </div>
+  <div class="stage" aria-label="Two real posts from @biohackinghq_">
+    <a class="card reel" href="https://www.instagram.com/reel/DfhxEt0HDJ-/" target="_blank" rel="noopener" aria-label="Watch the Dr. Bryan Ardis salt reel on Instagram"><img src="img/DfhxEt0HDJ-.jpg" alt="Reel cover: Hospitals give you 9,000 mg of salt first, Dr. Bryan Ardis"><span class="play"><span></span></span></a>
+    <a class="card caro" href="https://www.instagram.com/p/Dgst-G_GvqO/" target="_blank" rel="noopener" aria-label="See the foot soak carousel on Instagram"><img src="img/Dgst-G_GvqO.jpg" alt="Carousel cover: Soak your feet in vinegar and salt for 10 minutes before bed"></a>
+    <div class="chip c1"><b>237K plays</b><span class="g"></span>Reel, Dr. Bryan Ardis</div>
+    <div class="chip c2"><b>1,462 saves</b><span class="g"></span>Carousel, foot soak</div>
+  </div>
+</div></header>
+
+<section class="dark stats"><div class="w">
+  <div class="stat rv"><span class="an" data-count="198" data-suffix="K+">198K+</span><small>Instagram followers</small></div>
+  <div class="stat rv"><span class="an" data-count="2.4" data-dec="1" data-suffix="M">2.4M</span><small>views, last 30 days</small></div>
+  <div class="stat rv"><span class="an" data-count="481" data-suffix="K">481K</span><small>accounts reached, last 30 days</small></div>
+  <div class="stat rv"><span class="an" data-count="69" data-suffix="%">69%</span><small>from the US, Canada, UK and Australia</small></div>
+</div></section>
+
+<section class="sec" id="proof"><div class="w">
+  <div class="head rv"><div><h2 class="an">Real posts, real numbers.</h2><p class="intro">Every post here is live on @biohackinghq_. Tap one to open it on Instagram.</p></div></div>
+  <div class="proof">
+    <article class="pc reelc rv">
+      <a class="media" href="https://www.instagram.com/reel/DfhxEt0HDJ-/" target="_blank" rel="noopener"><img src="img/DfhxEt0HDJ-.jpg" alt="Reel cover: Hospitals give you 9,000 mg of salt first"><span class="play"><span></span></span></a>
+      <div><span class="type">Reel, 9 Nov 2026</span><h3>Dr. Bryan Ardis on hospital salt</h3>
+        <div class="kv"><div><b>237K</b><span>plays</span></div><div><b>7,259</b><span>likes</span></div><div><b>489</b><span>comments</span></div><div><b>55 s</b><span>expert clip</span></div></div>
+        <p class="note">Clip credited to The Dr. Ardis Show.</p>
+        <a class="go" href="https://www.instagram.com/reel/DfhxEt0HDJ-/" target="_blank" rel="noopener">Watch the reel on Instagram</a></div>
+    </article>
+    <article class="pc caroc rv">
+      <a class="media" href="https://www.instagram.com/p/Dgst-G_GvqO/" target="_blank" rel="noopener"><img src="img/Dgst-G_GvqO.jpg" alt="Carousel cover: Soak your feet in vinegar and salt for 10 minutes before bed"></a>
+      <div><span class="type">Carousel, 8 Dec 2026</span><h3>The 10-minute foot soak</h3>
+        <div class="kv"><div><b>54.7K</b><span>views</span></div><div><b>1,462</b><span>saves</span></div><div><b>845</b><span>shares</span></div><div><b>314</b><span>new followers</span></div></div>
+        <p class="note">~40K of its first 52K views came from people who don't follow the page yet.</p>
+        <a class="go" href="https://www.instagram.com/p/Dgst-G_GvqO/" target="_blank" rel="noopener">See the carousel on Instagram</a></div>
+    </article>
+  </div>
+  <p class="src rv">Reel: Instagram public counts, 9 Dec 2026. Carousel: Instagram Insights, 9 Dec 2026.</p>
+
+  <div class="head rv" style="margin-top:96px"><div><h2 class="an" style="max-width:none">Carousels from this week.</h2><p class="intro">Cinematic covers, one checkable claim each. Hover to pause, tap to open the post.</p></div></div>
+</div>
+  <div class="marquee rv"><div class="track">
+    <a href="https://www.instagram.com/p/Dgst-G_GvqO/" target="_blank" rel="noopener"><img src="img/Dgst-G_GvqO.jpg" alt="Foot soak carousel"></a>
+    <a href="https://www.instagram.com/p/DgtW7cZoDO-/" target="_blank" rel="noopener"><img src="img/DgtW7cZoDO-.jpg" alt="Oncologist carousel"></a>
+    <a href="https://www.instagram.com/p/DgtRyKmFBrB/" target="_blank" rel="noopener"><img src="img/DgtRyKmFBrB.jpg" alt="Hair regrowth patch carousel"></a>
+    <a href="https://www.instagram.com/p/DguEuxFFvNv/" target="_blank" rel="noopener"><img src="img/DguEuxFFvNv.jpg" alt="Colon cancer carousel"></a>
+    <a href="https://www.instagram.com/p/Dgtkeb1DZnc/" target="_blank" rel="noopener"><img src="img/Dgtkeb1DZnc.jpg" alt="Calf raises carousel"></a>
+    <a href="https://www.instagram.com/p/Dgsxw66nwzJ/" target="_blank" rel="noopener"><img src="img/Dgsxw66nwzJ.jpg" alt="CAR-T therapy carousel"></a>
+    <a href="https://www.instagram.com/p/DgshkA6lBlg/" target="_blank" rel="noopener"><img src="img/DgshkA6lBlg.jpg" alt="Legs up the wall carousel"></a>
+    <a href="https://www.instagram.com/p/Dgt6f0MkSjU/" target="_blank" rel="noopener"><img src="img/Dgt6f0MkSjU.jpg" alt="Sourdough carousel"></a>
+    <a href="https://www.instagram.com/p/Dgst-G_GvqO/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="img/Dgst-G_GvqO.jpg" alt=""></a>
+    <a href="https://www.instagram.com/p/DgtW7cZoDO-/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="img/DgtW7cZoDO-.jpg" alt=""></a>
+    <a href="https://www.instagram.com/p/DgtRyKmFBrB/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="img/DgtRyKmFBrB.jpg" alt=""></a>
+    <a href="https://www.instagram.com/p/DguEuxFFvNv/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="img/DguEuxFFvNv.jpg" alt=""></a>
+    <a href="https://www.instagram.com/p/Dgtkeb1DZnc/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="img/Dgtkeb1DZnc.jpg" alt=""></a>
+    <a href="https://www.instagram.com/p/Dgsxw66nwzJ/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="img/Dgsxw66nwzJ.jpg" alt=""></a>
+    <a href="https://www.instagram.com/p/DgshkA6lBlg/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="img/DgshkA6lBlg.jpg" alt=""></a>
+    <a href="https://www.instagram.com/p/Dgt6f0MkSjU/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="img/Dgt6f0MkSjU.jpg" alt=""></a>
+  </div></div>
+</section>
+
+<section class="sec dark mom" id="momentum"><div class="w">
+  <h2 class="an rv">Lots of momentum right now.</h2>
+  <p class="intro rv">Approaching 200K followers fast. Here is the last 7 days.</p>
+  <div class="grid">
+    <div class="rv"><span class="an" data-count="740" data-suffix="K">740K</span><br><small>views</small></div>
+    <div class="rv"><span class="an" data-count="6028">6,028</span><br><small>saves</small></div>
+    <div class="rv"><span class="an" data-count="5438">5,438</span><br><small>shares</small></div>
+    <div class="rv"><span class="an" data-count="3387">3,387</span><br><small>comments</small></div>
+  </div>
+  <div class="reach rv"><span class="an" data-count="58" data-prefix="58" data-suffix="%+">58%+</span><p>of the 481K accounts reached in 30 days don't follow the page yet. Reach is 2.4 times the follower count, so new people find every post.</p></div>
+  <p class="src rv">Instagram Insights for @biohackinghq_: 7 days to 9 Dec 2026; 30 days 10 Nov - 9 Dec 2026.</p>
+</div></section>
+
+<section class="sec" id="audience"><div class="w">
+  <h2 class="an rv">Where the followers are.</h2>
+  <p class="intro rv">English-speaking and health-first. Half of the page is in the US.</p>
+  <div class="bars">
+    <div class="bar us rv"><span class="lab">United States</span><span class="t"><i data-w="50"></i></span><span class="v">50%</span></div>
+    <div class="bar rv"><span class="lab">Canada, UK, Australia</span><span class="t"><i data-w="20"></i></span><span class="v">20%</span></div>
+    <div class="bar rv"><span class="lab">Europe</span><span class="t"><i data-w="9"></i></span><span class="v">9%</span></div>
+    <div class="bar rv"><span class="lab">Rest of world</span><span class="t"><i data-w="21"></i></span><span class="v">21%</span></div>
+  </div>
+  <p class="src rv">Instagram follower demographics, 9 Dec 2026.</p>
+</div></section>
+
+<section class="sec" id="how" style="padding-top:0"><div class="w">
+  <h2 class="an rv">How a partner post runs.</h2>
+  <div class="steps">
+    <div class="step rv"><span class="n">1</span><h3>Our best format</h3><p>A reel or carousel built around a named expert claim or a checkable fact, then your product. Labelled Paid partnership, no cure or treatment claims.</p></div>
+    <div class="step rv"><span class="n">2</span><h3>Keyword DM</h3><p>Everyone who comments the keyword gets your link by DM, so you see clicks, not just views.</p></div>
+    <div class="step rv"><span class="n">3</span><h3>Real numbers</h3><p>Instagram Insights screenshots within 10 days: views, reach, saves, shares and DMs sent.</p></div>
+  </div>
+  <p class="past rv">Past brand work: Longevity Farms, 10 product clips on @biohackinghq_ (Nov 2026).</p>
+</div></section>
+
+<section class="dark cta"><div class="w">
+  <h2 class="an rv">Packages and rates on request.</h2>
+  <p class="rv">Shared on a short intro call, matched to your product and goals.</p>
+  <div class="row rv"><a class="btn b-gold" href="../book/">Book a 20-min intro call</a><a class="btn b-wline" href="mailto:robin.amann1111@gmail.com?subject=BiohackingHQ%20partnership">Email Robin</a></div>
+</div></section>
+<footer><div class="w"><span>BiohackingHQ, run by Robin Amann, Szczecin, Poland</span><a href="https://www.instagram.com/biohackinghq_/" target="_blank" rel="noopener">@biohackinghq_ on Instagram</a></div></footer>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function fmt(v,dec){return dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US')}
+  function count(el){
+    var to=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),suf=el.dataset.suffix||'';
+    if(el.dataset.prefix){return}
+    if(reduce){return}
+    var t0=null,dur=1400;
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);el.textContent=fmt(to*e,dec)+suf;if(p<1)requestAnimationFrame(step)}
+    requestAnimationFrame(step)
+  }
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add('in');
+    el.querySelectorAll('[data-count]').forEach(count);
+    el.querySelectorAll('[data-w]').forEach(function(i){i.style.width=i.dataset.w+'%'});
+    io.unobserve(el)})},{threshold:.18});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body></html>
