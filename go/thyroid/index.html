@@ -13,16 +13,13 @@ h1{font-size:24px;line-height:1.2;margin:0 0 8px}p{margin:0 0 18px;color:var(--m
 .p{background:var(--gold);color:var(--navy)}.s{border:1px solid #2a3554;color:var(--txt);font-weight:600;font-size:15px}
 ol{margin:6px 0 18px;padding:14px 16px 14px 34px;background:var(--card);border-radius:12px;color:var(--txt)}li{margin:4px 0}
 b.g{color:var(--gold2)}small{color:var(--mut);font-size:12px}
-#x{display:none}.ia #x{display:block}.ia #n{display:none}
+#x{display:none}.ia #x{display:block}.ia #n{display:none}small a{text-decoration:underline}
 </style></head><body><main>
 <div class="mk">BIOHACKINGHQ</div>
 <div id="n"><h1>Opening Normal Labs, Still Exhausted...</h1><p>One second.</p><a class="b p" id="go" href="https://biohackinghq.gumroad.com/l/normal-labs">Continue</a></div>
-<div id="x"><h1>Normal Labs, Still Exhausted: Your 30-Day Plan to Find Out Why</h1>
-<p id="why">Instagram's built-in browser often blocks Apple Pay and Google Pay. Open this in your browser to check out in seconds.</p>
-<a class="b p" id="ext" href="https://biohackinghq.gumroad.com/l/normal-labs">Open in Safari to pay with Apple Pay</a>
-<ol id="steps"></ol>
-<a class="b s" id="here" href="https://biohackinghq.gumroad.com/l/normal-labs">Continue here instead</a>
-<small id="ft">Same page, same price. The browser just makes paying easier.</small></div>
+<div id="x"><h1 id="h2"></h1><p>Taking you to checkout...</p>
+<a class="b p" id="here" href="">Continue to checkout</a>
+<small id="ft"><a id="ext" href="" style="color:#9AA3B8">Payment button not showing? Open in Safari</a></small></div>
 <noscript><a class="b p" href="https://biohackinghq.gumroad.com/l/normal-labs">Continue</a></noscript>
 </main>
 <script>
@@ -43,20 +40,15 @@ function url(tag){
 function $(i){return document.getElementById(i)}
 if(!inapp){var u=url("bridge_direct");$("go").href=u;location.replace(u);return;}
 document.documentElement.className="ia";
-var here=url("bridge_inapp_stay");$("here").href=here;
-if(android){
- var dest=url("bridge_android_chrome"),hp=dest.replace(/^https:\/\//,"");
- var it="intent://"+hp+"#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(here)+";end";
- $("ext").href=it;$("ext").textContent="Open in Chrome to pay with Google Pay";
- $("steps").innerHTML="<li>Tap <b class=g>&#8942;</b> (top right)</li><li>Tap <b class=g>Open in Chrome</b></li><li>Pay with <b class=g>Google Pay</b>, PayPal or card</li>";
- location.href=it;
-}else if(ios){
- var s=url("bridge_ios_safari").replace(/^https:\/\//,"x-safari-https://");
- $("ext").href=s;
- $("steps").innerHTML="<li>Tap <b class=g>&middot;&middot;&middot;</b> (top right)</li><li>Tap <b class=g>Open in external browser</b></li><li>Pay with <b class=g>Apple Pay</b>, PayPal or card</li>";
- setTimeout(function(){location.href=s},60);
-}else{
- $("ext").href=here;$("ext").textContent="Continue";$("steps").style.display="none";
-}
+$("h2").textContent=document.querySelector("#n h1").textContent.replace("Opening ","").replace("...","");
+var here=url("bridge_inapp_auto"),click=url("bridge_inapp_click");
+$("here").href=click;
+var ext;
+if(android){var hp=url("bridge_android_chrome").replace(/^https:\/\//,"");ext="intent://"+hp+"#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(click)+";end";$("ext").textContent="Payment button not showing? Open in Chrome";}
+else if(ios){ext=url("bridge_ios_safari").replace(/^https:\/\//,"x-safari-https://");}
+else{$("ext").style.display="none";}
+if(ext)$("ext").href=ext;
+var left=false;$("ext").addEventListener("click",function(){left=true});$("here").addEventListener("click",function(){left=true});
+setTimeout(function(){if(!left)location.replace(here)},1000);
 })();
 </script></body></html>
