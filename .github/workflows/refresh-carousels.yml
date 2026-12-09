@@ -1,0 +1,36 @@
+name: Refresh media kit carousel grid
+on:
+  push:
+    branches: [main]
+    paths: [mediakit/carousels.json]
+  schedule:
+    - cron: "17 9 * * 3"   # Wednesdays 09:17 UTC: re-pulls covers for the posts in carousels.json
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refresh-carousels
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - run: python tools/refresh_carousels.py
+      - name: Commit new covers
+        run: |
+          git config user.name "bhq-grid-bot"
+          git config user.email "bhq-grid-bot@users.noreply.github.com"
+          git add -A mediakit/img/grid
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Media kit grid: refresh carousel covers"
+          git push
+      - name: Deploy Pages
+        if: success()
+        run: gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
