@@ -20,9 +20,9 @@ a{color:inherit}
 .hero h1{font-size:clamp(56px,7.6vw,104px);color:#fff;margin:40px 0 20px;max-width:10ch}
 .hero p{font-size:20px;max-width:28em;color:#FFE4E4;margin-bottom:28px}
 .hero .r{position:relative;overflow:hidden;background:var(--ink)}
-.hero .r img{width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;filter:saturate(1.05) contrast(1.05)}
-.hero .r:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(94,7,16,.55),transparent 30%),linear-gradient(0deg,rgba(5,10,25,.9),transparent 40%)}
-.hero .r figcaption{position:absolute;left:24px;right:24px;bottom:22px;z-index:2;font-size:14px;color:#fff}
+.hero .r img{width:100%;height:calc(100% - 110px);object-fit:cover;object-position:center 8%;display:block;filter:saturate(1.05) contrast(1.05)}
+.hero .r:after{content:"";position:absolute;inset:0 0 110px 0;background:linear-gradient(90deg,rgba(94,7,16,.5),transparent 25%)}
+.hero .r figcaption{position:absolute;left:0;right:0;bottom:0;height:110px;z-index:2;font-size:14px;color:#fff;background:var(--ink);padding:16px 24px;border-top:3px solid var(--gold)}
 .hero .r figcaption b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:26px;text-transform:uppercase;color:var(--gold)}
 /* scoreboard */
 .score{background:var(--ink);border-top:3px solid var(--gold)}
