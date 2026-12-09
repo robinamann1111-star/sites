@@ -1,54 +1,17 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer-when-downgrade">
 <meta name="theme-color" content="#0A0F1E"><title>Normal Labs, Still Exhausted: Your 30-Day Plan to Find Out Why | BiohackingHQ</title>
-<style>
-:root{--navy:#0A0F1E;--card:#111a30;--gold:#FFC74A;--gold2:#FFC74A;--txt:#F4F1EA;--mut:#9AA3B8}
-*{box-sizing:border-box}html,body{margin:0;background:var(--navy);color:var(--txt);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-main{max-width:420px;margin:0 auto;padding:28px 20px 40px;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
-.mk{font-size:12px;letter-spacing:.28em;color:var(--gold);font-weight:700;margin:0 0 14px}
-h1{font-size:24px;line-height:1.2;margin:0 0 8px}p{margin:0 0 18px;color:var(--mut)}
-.b{display:block;width:100%;text-align:center;text-decoration:none;border-radius:12px;padding:16px 14px;font-weight:700;font-size:17px;margin:0 0 12px}
-.p{background:var(--gold);color:var(--navy)}.s{border:1px solid #2a3554;color:var(--txt);font-weight:600;font-size:15px}
-ol{margin:6px 0 18px;padding:14px 16px 14px 34px;background:var(--card);border-radius:12px;color:var(--txt)}li{margin:4px 0}
-b.g{color:var(--gold2)}small{color:var(--mut);font-size:12px}
-#x{display:none}.ia #x{display:block}.ia #n{display:none}small a{text-decoration:underline}
-</style></head><body><main>
-<div class="mk">BIOHACKINGHQ</div>
-<div id="n"><h1>Opening Normal Labs, Still Exhausted...</h1><p>One second.</p><a class="b p" id="go" href="https://biohackinghq.gumroad.com/l/normal-labs">Continue</a></div>
-<div id="x"><h1 id="h2"></h1><p>Taking you to checkout...</p>
-<a class="b p" id="here" href="">Continue to checkout</a>
-<small id="ft"><a id="ext" href="" style="color:#9AA3B8">Payment button not showing? Open in Safari</a></small></div>
-<noscript><a class="b p" href="https://biohackinghq.gumroad.com/l/normal-labs">Continue</a></noscript>
-</main>
 <script>
-(function(){
-var BASE="https://biohackinghq.gumroad.com/l/normal-labs",CAMP="thyroid";
-var ua=navigator.userAgent||"",q=location.search.replace(/^\?/,"");
-var inapp=/Instagram|FBAN|FBAV|FB_IAB|FBIOS|musical_ly|BytedanceWebview/i.test(ua);
-var android=/Android/i.test(ua);
-var ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
-function url(tag){
- var p=new URLSearchParams(q);
- if(!p.get("utm_source"))p.set("utm_source",/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)?"facebook":"instagram");
- if(!p.get("utm_medium"))p.set("utm_medium","dm");
- if(!p.get("utm_campaign"))p.set("utm_campaign",CAMP);
- p.set("utm_content",tag);
- return BASE+(BASE.indexOf("?")<0?"?":"&")+p.toString();
-}
-function $(i){return document.getElementById(i)}
-if(!inapp){var u=url("bridge_direct");$("go").href=u;location.replace(u);return;}
-document.documentElement.className="ia";
-$("h2").textContent=document.querySelector("#n h1").textContent.replace("Opening ","").replace("...","");
-var here=url("bridge_inapp_auto"),click=url("bridge_inapp_click");
-$("here").href=click;
-var ext;
-if(android){var hp=url("bridge_android_chrome").replace(/^https:\/\//,"");ext="intent://"+hp+"#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(click)+";end";$("ext").textContent="Payment button not showing? Open in Chrome";}
-else if(ios){ext=url("bridge_ios_safari").replace(/^https:\/\//,"x-safari-https://");}
-else{$("ext").style.display="none";}
-if(ext)$("ext").href=ext;
-var left=false;$("ext").addEventListener("click",function(){left=true});$("here").addEventListener("click",function(){left=true});
-setTimeout(function(){if(!left)location.replace(here)},1000);
-})();
-</script></body></html>
+(function(){var BASE="https://biohackinghq.gumroad.com/l/normal-labs",CAMP="thyroid",ua=navigator.userAgent||"",p=new URLSearchParams(location.search.replace(/^\?/,""));
+if(!p.get("utm_source"))p.set("utm_source",/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)?"facebook":"instagram");
+if(!p.get("utm_medium"))p.set("utm_medium","dm");
+if(!p.get("utm_campaign"))p.set("utm_campaign",CAMP);
+p.set("utm_content","bridge_instant");
+location.replace(BASE+(BASE.indexOf("?")<0?"?":"&")+p.toString());})();
+</script>
+<meta http-equiv="refresh" content="0;url=https://biohackinghq.gumroad.com/l/normal-labs?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=thyroid&amp;utm_content=bridge_instant">
+<style>html,body{margin:0;background:#0A0F1E}</style></head><body>
+<noscript><a href="https://biohackinghq.gumroad.com/l/normal-labs" style="color:#FFC74A;font:17px sans-serif">Continue</a></noscript>
+</body></html>
