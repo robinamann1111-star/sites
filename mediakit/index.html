@@ -146,6 +146,10 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.track,.chip,.tag i{animation:none}.bar .t i{transition:none}html{scroll-behavior:auto}}
 @media (max-width:900px){.links{display:none}.hero .w,.profile{grid-template-columns:1fr}.stage{height:520px;max-width:420px;margin:0 auto;width:100%}.card.reel{width:220px;left:0}.card.caro{width:240px}.stats .w{grid-template-columns:1fr 1fr;gap:26px 0}.stat:nth-child(3){border-left:0;padding-left:0}.proof,.steps,.travel{grid-template-columns:1fr}.pc{grid-template-columns:140px 1fr}.bar{grid-template-columns:120px 1fr 50px}.track a{width:180px}.stat .an{font-size:42px}}
+
+/* QA 10 Dec: headline line spacing so commas/descenders never touch the next line */
+.sec h2,.cta h2,.hero h1{line-height:1.06!important}
+.sec h2,.cta h2,.hero h1,.step h3,.tc h3,.plan h3{text-wrap:balance}
 </style></head>
 <body>
 <nav><div class="w">
@@ -269,7 +273,8 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="split">
     <div class="rv"><span class="type">FOR CLINICIANS AND PODCAST HOSTS</span>
       <h2 class="an" style="margin-top:12px">Podcast clips, credited to you.</h2>
-      <p class="intro">We cut the strongest moment from your episode, you approve it, and it runs on @biohackinghq_ with your name and show on screen.</p></div>
+      <p class="intro">We cut the strongest moment from your episode, you approve it, and it runs on @biohackinghq_ with your name and show on screen.</p>
+      <a class="btn b-line" href="../clinicians/" style="margin-top:22px">See the clinician plans</a></div>
     <article class="kahn rv">
       <span class="type">PODCAST COLLAB, DEC 2026</span>
       <h3>Dr. Joel Kahn, Heart Doc VIP</h3>
