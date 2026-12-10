@@ -150,11 +150,27 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 /* QA 10 Dec: headline line spacing so commas/descenders never touch the next line */
 .sec h2,.cta h2,.hero h1{line-height:1.06!important}
 .sec h2,.cta h2,.hero h1,.step h3,.tc h3,.plan h3{text-wrap:balance}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.plans.p4{grid-template-columns:repeat(4,1fr)}.plans.p2{grid-template-columns:repeat(2,1fr)}
+.plan{background:var(--ch);border:1px solid var(--c06);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.plan.hot{border-color:rgba(255,199,74,.55);box-shadow:0 30px 70px -36px rgba(255,199,74,.4)}
+.plan h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:28px;line-height:1.05}
+.plan .price{font-family:Anton,sans-serif;font-size:48px;color:var(--gold);line-height:1;margin:14px 0 4px}
+.plan .price small{font-family:Inter,sans-serif;font-size:15px;color:var(--c70)}
+.plan .alt{font-size:14px;color:var(--c50);margin-bottom:16px}
+.plan ul{list-style:none;display:grid;gap:9px;color:var(--c70);margin-bottom:14px;flex:1}
+.plan li{padding-left:22px;position:relative}
+.plan li:before{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.plan li b{color:var(--cream)}
+.ratenote{margin-top:30px;padding:22px 24px;background:var(--ch);border-radius:16px;border-left:3px solid var(--gold);color:var(--c70)}
+.ratenote b{color:var(--cream)}
+@media(max-width:1100px){.plans.p4{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.plans,.plans.p4,.plans.p2{grid-template-columns:1fr}}
 </style></head>
 <body>
 <nav><div class="w">
   <a class="logo" href="#top"><img src="img/avatar.jpg" alt="">Biohacking HQ</a>
-  <div class="links"><a href="#profile">The page</a><a href="#proof">Proof</a><a href="#results">Results</a><a href="#audience">Audience</a><a href="#how">How it works</a><a href="../clinicians/">For clinicians</a></div>
+  <div class="links"><a href="#profile">The page</a><a href="#proof">Proof</a><a href="#results">Results</a><a href="#audience">Audience</a><a href="#how">How it works</a><a href="#rates">Rates</a><a href="../clinicians/">For clinicians</a></div>
   <a class="btn b-gold" href="../book/" style="padding:11px 20px;font-size:15px">Book a call</a>
 </div></nav>
 
@@ -315,6 +331,29 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <div><b>Certified Pep</b><span>3 sponsored posts, 2026</span></div>
   </div>
   <p class="safe rv"><b>Brand safety.</b> No medical or cure claims for any product. Every partner post carries Instagram's Paid partnership label. We only take brands that fit a health-first audience, and we approve the fit before anything is made.</p>
+</div></section>
+
+<section class="sec" id="rates" style="padding-top:0"><div class="w">
+  <span class="type rv">RATE CARD</span>
+  <h2 class="an rv">After the founding slots.</h2>
+  <p class="lead rv">Fixed prices, paid upfront, nothing starts before payment and your material. Pick one below and pay by card, or book a call and we build it with you.</p>
+  <div class="plans p4">
+    <div class="plan rv"><span class="type">SINGLE</span><h3>1 carousel</h3><div class="price">500 <small>USD</small></div><div class="alt">100% upfront, written contract</div>
+      <ul><li><b>1 carousel</b> about your product on @biohackinghq_</li><li>Paid partnership label, no cure claims</li><li>Comment keyword with an automatic DM to your link</li><li>Files yours forever, ad rights included</li></ul><div class="row"><a class="btn b-gold" href="https://buy.stripe.com/00weVd3PzaLqciF5xR7AI0g" target="_blank" rel="noopener">Buy now</a></div></div>
+    <div class="plan rv"><span class="type">SINGLE</span><h3>1 reel</h3><div class="price">750 <small>USD</small></div><div class="alt">100% upfront, written contract</div>
+      <ul><li><b>1 reel</b> about your product on @biohackinghq_</li><li>Paid partnership label, no cure claims</li><li>Comment keyword with an automatic DM to your link</li><li>Files yours forever, ad rights included</li></ul><div class="row"><a class="btn b-gold" href="https://buy.stripe.com/7sY5kDfyh06M5Uh0dx7AI0h" target="_blank" rel="noopener">Buy now</a></div></div>
+    <div class="plan hot rv"><span class="type">BUNDLE</span><h3>Campaign</h3><div class="price">1,500 <small>USD</small></div><div class="alt">100% upfront, written contract</div>
+      <ul><li><b>4 carousels + 2 reels</b> on @biohackinghq_</li><li>Paid partnership label, no cure claims</li><li>Comment keyword with an automatic DM to your link</li><li>Files yours forever, ad rights included</li></ul><div class="row"><a class="btn b-gold" href="https://buy.stripe.com/dRm5kD85P9HmdmJ4tN7AI0i" target="_blank" rel="noopener">Buy now</a></div></div>
+    <div class="plan rv"><span class="type">BUNDLE XL</span><h3>Big campaign</h3><div class="price">2,500 <small>USD</small></div><div class="alt">100% upfront, written contract</div>
+      <ul><li><b>8 carousels + 4 reels</b> on @biohackinghq_</li><li><b>1 feature</b> in the BiohackingHQ newsletter</li><li>Paid partnership label, no cure claims</li><li>Comment keyword with an automatic DM to your link</li><li>Files yours forever, ad rights included</li></ul><div class="row"><a class="btn b-gold" href="https://buy.stripe.com/8x2aEXbi1dXC6Yl6BV7AI0j" target="_blank" rel="noopener">Buy now</a></div></div>
+  </div>
+  <div class="plans p2">
+    <div class="plan rv"><span class="type">MONTHLY</span><h3>Brand Partner</h3><div class="price">3,000 <small>USD / month</small></div><div class="alt">100% upfront, written contract</div>
+      <ul><li><b>A steady monthly presence</b> on @biohackinghq_, carousels and reels planned with you</li><li><b>1 feature</b> in the newsletter every month</li><li>First pick of posting slots</li><li>Month-to-month, cancel any month; 3-month minimum = 15% off (2,550 USD / month)</li></ul><div class="row"><a class="btn b-gold" href="https://buy.stripe.com/cNi3cvadXg5K0zXbWf7AI0k" target="_blank" rel="noopener">Start monthly</a></div></div>
+    <div class="plan rv"><span class="type">PARTNER + ADS</span><h3>Partner + whitelisting</h3><div class="price">5,000 <small>USD</small></div><div class="alt">100% upfront, written contract</div>
+      <ul><li><b>1 month of Brand Partner</b></li><li><b>1 month of whitelisting:</b> you run ads from the @biohackinghq_ account</li><li>Ad spend is yours, paid to Meta directly</li></ul><div class="row"><a class="btn b-gold" href="https://buy.stripe.com/fZuaEXbi17ze2I55xR7AI0l" target="_blank" rel="noopener">Buy now</a></div></div>
+  </div>
+  <p class="ratenote rv"><b>Extras on request.</b> Landing page or website 1,500 USD · Ad creative pack (6 statics + 3 video ads) 750 USD · Comment-keyword DM funnel on your own account 750 USD · 10 clips from your own material 750 USD. Content for your own page (8 carousels + 4 reels a month) from 2,125 USD / month. Not sure which fits? <a href="../book/" style="color:var(--gold);font-weight:700">Book 20 minutes</a>.</p>
 </div></section>
 
 <section class="cta"><div class="w">
