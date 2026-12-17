@@ -1,15 +1,60 @@
 {
-  "updated": "2026-12-09",
-  "source": "InstantDM list_posts, 9 newest CAROUSEL_ALBUM posts on @biohackinghq_",
+  "updated": "2026-12-17",
+  "source": "InstantDM creator_insights ig_media, top 9 carousels by views of the latest 100 posts (to 17 Dec)",
   "posts": [
-    {"code": "Dgu-aElFPxB", "alt": "Carousel: 5 clove combinations"},
-    {"code": "Dgu30lGFFAv", "alt": "Carousel: 5 foods that clear toxins"},
-    {"code": "DgucBMAlorf", "alt": "Carousel: the 108-year-old doctor"},
-    {"code": "DguPBmpES9_", "alt": "Carousel: plastic in the brain"},
-    {"code": "DguEuxFFvNv", "alt": "Carousel: colon cancer under 50"},
-    {"code": "Dgt6f0MkSjU", "alt": "Carousel: sourdough"},
-    {"code": "Dgt1Vb-lvDG", "alt": "Carousel: banana and black pepper"},
-    {"code": "DgtwIZyEXw7", "alt": "Carousel: lab-grown meat"},
-    {"code": "Dgtkeb1DZnc", "alt": "Carousel: toe raises before bed"}
+    {
+      "code": "Dg52dg3GnMh",
+      "alt": "Carousel: Stop eating sweet potatoes hot. Cooling them in the fridge d",
+      "views": 12964,
+      "comments": 6
+    },
+    {
+      "code": "DhBPABylADD",
+      "alt": "Carousel: People with gray hair took vitamin B10 (PABA) and got their ",
+      "views": 11804,
+      "comments": 29
+    },
+    {
+      "code": "Dg8bQa4G4t0",
+      "alt": "Carousel: Sourdough starter is one of nature's Ozempic. Eating a disgu",
+      "views": 11133,
+      "comments": 22
+    },
+    {
+      "code": "Dg8iNuTm48t",
+      "alt": "Carousel: Colon cancer is now the No. 1 cancer killer of men under 50.",
+      "views": 10818,
+      "comments": 4
+    },
+    {
+      "code": "DhA57zzoCrn",
+      "alt": "Carousel: Taking magnesium correctly will turn you into a testosterone",
+      "views": 10471,
+      "comments": 19
+    },
+    {
+      "code": "Dg-i8xAnF18",
+      "alt": "Carousel: For the first time in human history, we're dunking chicken i",
+      "views": 10349,
+      "comments": 8
+    },
+    {
+      "code": "Dg5o1I0GnBg",
+      "alt": "Carousel: This couple is 85 and 87 years old. They take zero medicatio",
+      "views": 10131,
+      "comments": 5
+    },
+    {
+      "code": "DhAIp77lfrm",
+      "alt": "Carousel: A 28-year-old landed after a long flight, stood up fast, and",
+      "views": 10092,
+      "comments": 5
+    },
+    {
+      "code": "Dg59WE9Ftuh",
+      "alt": "Carousel: At 95, she still works as a model and looks 45. She has no s",
+      "views": 9903,
+      "comments": 4
+    }
   ]
 }
