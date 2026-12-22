@@ -1,10 +1,11 @@
 /* BiohackingHQ: black #0A0908, panel #14110C, line #3A3320, gold #FFC74A, text #F3EDE0 */
 section[style*="#0A0F1E"],div[style*="background-color:#0A0F1E"],.proof,#offers{background:#0A0908!important}
-div[style*="background:#0E1630"],.u5j3l0{background:#14110C!important;border-color:#3A3320!important}
+div[style*="background:#0E1630"]{background:#14110C!important;border-color:#3A3320!important}
+.dream-container.h-full.u5j3l0{background-color:#14110C!important}
 ._1lgh8461{background-color:#1A160F!important}
 section[style*="#2B070C"]{background:#14110C!important}
 input[type=email]{background:#1A160F!important;color:#F3EDE0!important}input[type=email]::placeholder{color:#B9AE98!important}
-.post-content-node [style*="F5F1E8" i],.post-content-node ._1gqvddm0{background:#14110C!important;border-color:#3A3320!important}
+[style*="--post-section-background-color:#f5f1e8" i]{background:#14110C!important;border-color:#3A3320!important}
 .post-content-node p,.post-content-node li,.post-content-node span{color:#F3EDE0!important}
 .post-content-node h1,.post-content-node h2,.post-content-node h3,.post-content-node h1 *,.post-content-node h2 *,.post-content-node h3 *{color:#FFC74A!important}
 .post-content-node a:not(.ykh5t1),.post-content-node a:not(.ykh5t1) *{color:#FFC74A!important}
@@ -12,7 +13,11 @@ input[type=email]{background:#1A160F!important;color:#F3EDE0!important}input[typ
 ._1arc3hn5{background:#FFC74A!important;color:#0A0908!important}
 .bq,.bqs,a.gc.ic,a.gc,.w.rv{background:radial-gradient(at 50% 0,#2A2212 0,#14110C 55%,#0C0A07 100%)!important;border-color:#FFC74A!important}
 .bq span,.doc,.bqs .card,.sks75pf{background-color:#0C0A07!important}
-.hhero{background-image:none!important}
+html body .bhq section.hhero.hhero{background:#0A0908!important}
+html body .bhq .hhero-art.hhero-art img{content:url("https://robinamann1111-star.github.io/sites/nl/hero.jpg");border:1px solid #3A3320;border-radius:18px;filter:none}
+html body .bhq .hhero-art.hhero-art::after{display:none!important}html body .bhq .foot{background:#0A0908!important}html body .bhq .gx-proof span{background:#14110C!important}
+html body .bhq h1.h1,html body .bhq .hhero h1,html body .bhq h2{color:#F3EDE0}
+html body .bhq .proof.proof,html body .bhq #offers#offers,html body .bhq section.pad.pad{background:#0A0908!important}
 @media (hover:hover){a[class*=embla__slide]>div,a[href*="/p/"] img{transition:transform .25s ease,box-shadow .25s ease}a[class*=embla__slide]:hover>div{transform:translateY(-4px)}button,a.bdk9l25,input[type=submit]{transition:transform .18s ease,filter .18s ease}button:hover,a.bdk9l25:hover,input[type=submit]:hover{transform:scale(1.04);filter:brightness(1.08)}}
 img[src*="23682909-dc3f-4537-861f-ab0670e95ad5"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/23682909.jpg")}
 img[src*="8dda7534-fb2c-4fae-9189-a84a9406d3fa"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/8dda7534.jpg")}
@@ -29,4 +34,17 @@ img[src*="e4fc3230-78e6-4f00-a0fd-95ecbf571b08"]{content:url("https://robinamann
 img[src*="c6e45691-dd22-4767-9da0-2c8795094d74"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/c6e45691.jpg")}
 img[src*="82e37170-1176-41ff-9c00-836e36277043"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/82e37170.jpg")}
 img[src*="59277d0b-40b3-4b2b-ad4d-70276b337204"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/59277d0b.jpg")}
+img[src*="86b914f4-a6bc-4b2b-bbf3-3562063cc2f5"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/86b914f4.jpg")}
+img[src*="1de1a6c6-e840-48b7-a339-f28c70f77379"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/1de1a6c6.jpg")}
+img[src*="c55080c1-5303-4236-b89f-ce28da1f7010"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/c55080c1.jpg")}
+img[src*="412d836f-7382-4b6b-8041-a30263370bc7"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/412d836f.jpg")}
+img[src*="04f2c482-17fd-481f-9195-8418279f864a"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/04f2c482.jpg")}
+img[src*="dd780b38-3379-4660-a1b1-a5af7718f323"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/dd780b38.jpg")}
+img[src*="09960711-6806-4692-bf26-c7e60ffec122"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/09960711.jpg")}
+img[src*="8b8dd335-a32c-4e33-bb37-1266135c8296"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/8b8dd335.jpg")}
+img[src*="f56e93b2-c68d-42af-9fdf-891bb33ad69d"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/f56e93b2.jpg")}
+img[src*="b52b2c7f-75e0-45c8-b5c2-fc16be015769"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/b52b2c7f.jpg")}
+img[src*="22e61b99-a1bb-440d-b239-488164188114"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/22e61b99.jpg")}
+img[src*="4bcc009c-d575-4289-bdd7-788ef3d2cfbd"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/4bcc009c.jpg")}
+img[src*="04e95f46-1daf-4992-8417-ae8e763acb29"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/04e95f46.jpg")}
 img[src*="landscape_newsletter_thumbnail_general"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/weekly.jpg")}
