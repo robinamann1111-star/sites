@@ -1,0 +1,6 @@
+/* Kingdom First: black #0C0B08, panel #14120D, line #4A3D20, muted gold #C2A05A, text #F1E6C8 */
+._1arc3hn0{background:#14120D!important;border:1px solid #6E5A2C!important;border-radius:14px}._1arc3hn0 *{color:#F1E6C8!important}
+html .post-content-node ._1arc3hn0 a._1arc3hn5,html .post-content-node ._1arc3hn0 a._1arc3hn5 *{background:#C2A05A!important;color:#0C0B08!important;border-radius:8px}
+img[src*="thumbnail"],a[href*="/p/"] img[src*="uploads/asset"]{filter:sepia(.75) saturate(1.15) brightness(.95)}
+.kq,[class^="kf"] .banner{background:radial-gradient(at 50% 0,#2A2212,#0C0B08 65%)!important}
+@media (hover:hover){a[class*=embla__slide]>div,a[href*="/p/"] img{transition:transform .25s ease,box-shadow .25s ease}a[class*=embla__slide]:hover>div{transform:translateY(-4px)}button,a.bdk9l25,input[type=submit]{transition:transform .18s ease,filter .18s ease}button:hover,a.bdk9l25:hover,input[type=submit]:hover{transform:scale(1.04);filter:brightness(1.08)}}
