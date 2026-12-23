@@ -28,3 +28,7 @@ img[src*="ohq_mascot"]{content:url("https://robinamann1111-star.github.io/sites/
 
 /* 23 Dec evening: footer links on one line */
 .u5j3l1>.ybdwbv0:has(>span>a.ey1jsk0){margin:0!important;padding:4px 0!important;line-height:1.5!important;align-self:center!important}
+
+/* 23 Dec night: one evergreen picture for all older issues */
+img[src*="013e3805-37a2-422e-bfc5-573c4920a324"],img[src*="289a5040-3fa1-4a08-b63a-5f774c21c9cb"],img[src*="2e58fc53-e999-4c17-afb0-bc77a2a7e406"],img[src*="4f6a7146-2643-4719-a3c9-ca868c25b32a"],img[src*="b53e0c2f-d4f9-42fa-8de6-0e6383391b0c"],img[src*="cef2bfc2-106f-470e-b1be-b66aeefd88b4"],img[src*="e53a37f0-a222-44af-9686-5e183e776ad0"]{content:url("https://robinamann1111-star.github.io/sites/nl/ohq_weekly_v3.jpg")!important}
+img[src*="3770c093-37a3-47d7-832e-5abbba424b08"],img[src*="4302251f-7be1-46d5-849b-cc5aa0872f96"],img[src*="931001c3-f73b-4e38-bac1-c819107a9122"],img[src*="a8ead2ee-3224-4fef-b671-b3aff158b0d3"],img[src*="e53a37f0-a222-44af-9686-5e183e776ad0"]{content:url("https://robinamann1111-star.github.io/sites/nl/ohq_pro_v3.jpg")!important}
