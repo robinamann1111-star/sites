@@ -5,3 +5,14 @@ img[src*="thumbnail"],a[href*="/p/"] img[src*="uploads/asset"]{filter:sepia(.75)
 section[style*="background:#EDE6D6" i]{background:#14120D!important}section[style*="background:#EDE6D6" i] :is(h1,h2,h3,h4,h5,p,span,a){color:#F1E6C8!important}
 .kq,[class^="kf"] .banner{background:radial-gradient(at 50% 0,#2A2212,#0C0B08 65%)!important}
 @media (hover:hover){a[class*=embla__slide]>div,a[href*="/p/"] img{transition:transform .25s ease,box-shadow .25s ease}a[class*=embla__slide]:hover>div{transform:translateY(-4px)}button,a.bdk9l25,input[type=submit]{transition:transform .18s ease,filter .18s ease}button:hover,a.bdk9l25:hover,input[type=submit]:hover{transform:scale(1.04);filter:brightness(1.08)}}
+
+/* 23 Dec, Robin: more space between sections, no mascots, dark footer bar */
+section._1ny5scw0:has(h1,h2,h3,form,p){padding-top:112px!important;padding-bottom:112px!important}
+section._1ny5scw0>div:has(>.post-root-element){gap:28px!important}
+._1ny5scw8>.post-root-element{margin-top:72px!important}
+.post-root-element .grid{gap:40px!important}
+section._1ny5scw0:not(:has(.post-root-element,.grid,input[type=search]))>div{max-width:920px;margin-left:auto!important;margin-right:auto!important}
+._1te91d10{background:#0C0B08!important}._1te91d10 *{color:#C9BC97!important;border-color:#3A3320!important}
+@media (max-width:720px){section._1ny5scw0:has(h1,h2,h3,form,p){padding-top:76px!important;padding-bottom:76px!important}._1ny5scw8>.post-root-element{margin-top:52px!important}.post-root-element .grid{gap:28px!important}}
+img[alt="Kingdom First lion"]{content:url("https://media.beehiiv.com/cdn-cgi/image/trim=110;110;110;110,format=png/uploads/publication/logo/fd4bcafc-b91d-4e67-ada1-ec9e1c672b6a/upload_ea86d6a6d59dac4f.png")!important;object-fit:contain!important;border-radius:50%}
+body:has(img[src*="ea86d6a6"]) img[alt="Kingdom First lion"]{display:none!important}

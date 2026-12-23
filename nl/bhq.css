@@ -52,3 +52,12 @@ img[src*="22e61b99-a1bb-440d-b239-488164188114"]{content:url("https://robinamann
 img[src*="4bcc009c-d575-4289-bdd7-788ef3d2cfbd"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/4bcc009c.jpg")}
 img[src*="04e95f46-1daf-4992-8417-ae8e763acb29"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/04e95f46.jpg")}
 img[src*="landscape_newsletter_thumbnail_general"]{content:url("https://robinamann1111-star.github.io/sites/nl/img/weekly.jpg")}
+
+/* 23 Dec, Robin: more space between sections, no mascots, dark footer bar */
+section._1ny5scw0:has(h1,h2,h3,form,p){padding-top:112px!important;padding-bottom:112px!important}
+section._1ny5scw0>div:has(>.post-root-element){gap:28px!important}
+._1ny5scw8>.post-root-element{margin-top:72px!important}
+.post-root-element .grid{gap:40px!important}
+section._1ny5scw0:not(:has(.post-root-element,.grid,input[type=search]))>div{max-width:920px;margin-left:auto!important;margin-right:auto!important}
+._1te91d10{background:#0A0908!important}._1te91d10 *{color:#B9AE98!important;border-color:#3A3320!important}
+@media (max-width:720px){section._1ny5scw0:has(h1,h2,h3,form,p){padding-top:76px!important;padding-bottom:76px!important}._1ny5scw8>.post-root-element{margin-top:52px!important}.post-root-element .grid{gap:28px!important}}

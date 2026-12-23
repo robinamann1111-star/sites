@@ -15,3 +15,13 @@ img{filter:grayscale(1) contrast(1.05)}
 html body ._1arc3hn0._1arc3hn0 a._1arc3hn5,html body ._1arc3hn0._1arc3hn0 a._1arc3hn5 *{background:#ECEEF1!important;color:#070708!important;border-radius:10px}
 input[type=email]{background:#0D0E11!important;color:#ECEEF1!important}
 @media (hover:hover){a[class*=embla__slide]>div,a[href*="/p/"] img{transition:transform .25s ease,box-shadow .25s ease}a[class*=embla__slide]:hover>div{transform:translateY(-4px)}button,a.bdk9l25,input[type=submit]{transition:transform .18s ease,filter .18s ease}button:hover,a.bdk9l25:hover,input[type=submit]:hover{transform:scale(1.04);filter:brightness(1.08)}}
+
+/* 23 Dec, Robin: more space between sections, no mascots, dark footer bar */
+section._1ny5scw0:has(h1,h2,h3,form,p){padding-top:112px!important;padding-bottom:112px!important}
+section._1ny5scw0>div:has(>.post-root-element){gap:28px!important}
+._1ny5scw8>.post-root-element{margin-top:72px!important}
+.post-root-element .grid{gap:40px!important}
+section._1ny5scw0:not(:has(.post-root-element,.grid,input[type=search]))>div{max-width:920px;margin-left:auto!important;margin-right:auto!important}
+._1te91d10{background:#070708!important}._1te91d10 *{color:#B9BEC7!important;border-color:#2A2D33!important}
+@media (max-width:720px){section._1ny5scw0:has(h1,h2,h3,form,p){padding-top:76px!important;padding-bottom:76px!important}._1ny5scw8>.post-root-element{margin-top:52px!important}.post-root-element .grid{gap:28px!important}}
+img[src*="ohq_mascot"]{content:url("https://robinamann1111-star.github.io/sites/nl/ohq_logo.png")!important;object-fit:contain!important;border-radius:50%}
