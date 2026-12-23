@@ -25,3 +25,6 @@ section._1ny5scw0:not(:has(.post-root-element,.grid,input[type=search]))>div{max
 ._1te91d10{background:#070708!important}._1te91d10 *{color:#B9BEC7!important;border-color:#2A2D33!important}
 @media (max-width:720px){section._1ny5scw0:has(h1,h2,h3,form,p){padding-top:76px!important;padding-bottom:76px!important}._1ny5scw8>.post-root-element{margin-top:52px!important}.post-root-element .grid{gap:28px!important}}
 img[src*="ohq_mascot"]{content:url("https://robinamann1111-star.github.io/sites/nl/ohq_logo.png")!important;object-fit:contain!important;border-radius:50%}
+
+/* 23 Dec evening: footer links on one line */
+.u5j3l1>.ybdwbv0:has(>span>a.ey1jsk0){margin:0!important;padding:4px 0!important;line-height:1.5!important;align-self:center!important}

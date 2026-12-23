@@ -16,3 +16,6 @@ section._1ny5scw0:not(:has(.post-root-element,.grid,input[type=search]))>div{max
 @media (max-width:720px){section._1ny5scw0:has(h1,h2,h3,form,p){padding-top:76px!important;padding-bottom:76px!important}._1ny5scw8>.post-root-element{margin-top:52px!important}.post-root-element .grid{gap:28px!important}}
 img[alt="Kingdom First lion"]{content:url("https://media.beehiiv.com/cdn-cgi/image/trim=110;110;110;110,format=png/uploads/publication/logo/fd4bcafc-b91d-4e67-ada1-ec9e1c672b6a/upload_ea86d6a6d59dac4f.png")!important;object-fit:contain!important;border-radius:50%}
 body:has(img[src*="ea86d6a6"]) img[alt="Kingdom First lion"]{display:none!important}
+
+/* 23 Dec evening: footer links on one line */
+.u5j3l1>.ybdwbv0:has(>span>a.ey1jsk0){margin:0!important;padding:4px 0!important;line-height:1.5!important;align-self:center!important}

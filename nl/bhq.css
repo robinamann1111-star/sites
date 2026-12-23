@@ -61,3 +61,13 @@ section._1ny5scw0>div:has(>.post-root-element){gap:28px!important}
 section._1ny5scw0:not(:has(.post-root-element,.grid,input[type=search]))>div{max-width:920px;margin-left:auto!important;margin-right:auto!important}
 ._1te91d10{background:#0A0908!important}._1te91d10 *{color:#B9AE98!important;border-color:#3A3320!important}
 @media (max-width:720px){section._1ny5scw0:has(h1,h2,h3,form,p){padding-top:76px!important;padding-bottom:76px!important}._1ny5scw8>.post-root-element{margin-top:52px!important}.post-root-element .grid{gap:28px!important}}
+
+/* 23 Dec evening: second pass, upgrade page */
+div:has(>h2.v3sg6r0~h2.v3sg6r0){max-width:820px!important;margin:64px auto 0!important;gap:18px!important}
+div:has(>h2.v3sg6r0~h2.v3sg6r0)>h2{margin-top:88px!important}div:has(>h2.v3sg6r0~h2.v3sg6r0)>h2:first-child{margin-top:24px!important}
+div:has(>h2.v3sg6r0~h2.v3sg6r0)>p{line-height:1.65!important}
+div:has(>h2.v3sg6r0~h2.v3sg6r0)>div{margin:72px 0 0!important}
+._1ny5scw6._1ny5scw9:has(>div>h2.v3sg6r0~h2.v3sg6r0){gap:72px!important}
+.card:has(>.tag){background:radial-gradient(at 50% 0,#2A2212 0,#14110C 55%,#0C0A07 100%)!important;border-color:#FFC74A!important}
+h1{line-height:1.12!important}
+@media (max-width:720px){div:has(>h2.v3sg6r0~h2.v3sg6r0)>h2{margin-top:60px!important}._1ny5scw6._1ny5scw9:has(>div>h2.v3sg6r0~h2.v3sg6r0){gap:48px!important}}
