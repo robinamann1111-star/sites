@@ -51,4 +51,4 @@ const pick=()=>{busy=0;const m=innerHeight*.46;let b=null,d=1e9;for(const e of T
 addEventListener('scroll',()=>{if(!busy){busy=1;requestAnimationFrame(pick)}},{passive:true});pick();
 const at=e=>{const c=e.target.closest&&e.target.closest('.tc');if(!c)return null;const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px');return c};
 let p=null;const up=()=>{if(p)p.classList.remove('press');p=null};addEventListener('pointerdown',e=>{p=at(e);if(p){lit(p);p.classList.add('press')}},{passive:true});addEventListener('pointermove',e=>{if(e.buttons)at(e)},{passive:true});addEventListener('pointerup',up);addEventListener('pointercancel',up);
-})()</script></body></html>
+})()</script><script data-hq-count src="../../c.js" defer></script></body></html>
