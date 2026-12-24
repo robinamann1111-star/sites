@@ -21,7 +21,8 @@ send(page,document.title);
 function click(e){if(e.type=="auxclick"&&e.button!=1)return;var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var u;try{u=new URL(a.href)}catch(x){return}
 var h=u.host,k=/gumroad\.com$/.test(h)?"buy":/buy\.stripe\.com$/.test(h)?"pay":/calendar\.google\.com$/.test(h)?"book":/beehiiv\.com$/.test(h)?"newsletter":/salianta\.com$/.test(h)?"shop":u.protocol=="mailto:"?"email":"";
 if(!k)return;
-var id=k=="buy"||k=="pay"?"/"+u.pathname.split("/").filter(Boolean).pop():"",t=(a.innerText||"").replace(/\s+/g," ").trim().slice(0,60);
+if(k=="buy"&&/\/l\/(5TestsFreeGuide|longevity)$/.test(u.pathname))k="free";
+var id=k=="buy"||k=="pay"||k=="free"?"/"+u.pathname.split("/").filter(Boolean).pop():"",t=(a.innerText||"").replace(/\s+/g," ").trim().slice(0,60);
 send(k+id+" from "+page,k+": "+t,1)}
 addEventListener("click",click,true);addEventListener("auxclick",click,true);
 })();
