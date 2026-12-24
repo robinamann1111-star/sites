@@ -9,7 +9,7 @@
 if(!p.get("utm_source"))p.set("utm_source",/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)?"facebook":"instagram");
 if(!p.get("utm_medium"))p.set("utm_medium","dm");
 if(!p.get("utm_campaign"))p.set("utm_campaign",CAMP);
-p.set("utm_content","bridge_instant");
+if(!p.get("utm_content"))p.set("utm_content","bridge_instant");
 location.replace(BASE+(BASE.indexOf("?")<0?"?":"&")+p.toString());})();
 </script>
 <meta http-equiv="refresh" content="0;url=https://salianta.com/products/max-detox-acai-detox?sca_ref=7412359.hb3AEXAiQ6CD1&amp;utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=detox&amp;utm_content=bridge_instant">
