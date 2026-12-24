@@ -71,3 +71,21 @@ div:has(>h2.v3sg6r0~h2.v3sg6r0)>div{margin:72px 0 0!important}
 .card:has(>.tag){background:radial-gradient(at 50% 0,#2A2212 0,#14110C 55%,#0C0A07 100%)!important;border-color:#FFC74A!important}
 h1{line-height:1.12!important}
 @media (max-width:720px){div:has(>h2.v3sg6r0~h2.v3sg6r0)>h2{margin-top:60px!important}._1ny5scw6._1ny5scw9:has(>div>h2.v3sg6r0~h2.v3sg6r0){gap:48px!important}}
+
+/* 24 Dec: phone header, readable dark cards, tappable guide cards */
+@media(max-width:520px){html body .bhq header.topbar .wrap{gap:10px}html body .bhq header.topbar .brand{gap:8px;min-width:0}html body .bhq header.topbar .brand img{width:26px;height:26px}html body .bhq header.topbar .brand span{font-size:15px}html body .bhq header.topbar .btn.btn-s{white-space:nowrap;font-size:11px;padding:10px 13px;letter-spacing:.02em;flex:none}}
+html body .bhq .which .w{position:relative;background:linear-gradient(160deg,#1A1610,#0F0D0A)!important;border:1px solid rgba(255,199,74,.35)!important;transition:border-color .2s ease,transform .2s ease}
+html body .bhq .which .w a::after{content:"";position:absolute;inset:0;border-radius:inherit}
+html body .bhq .which .w a::before{content:"\2192";float:right;margin-left:10px;font-weight:800}
+html body .bhq .which .w:hover{border-color:#FFC74A!important;transform:translateY(-3px)}html body .bhq .which .w:active{transform:scale(.98)}
+html body .bhq .gc .cta{text-align:center;text-wrap:balance}
+@media(max-width:760px){html body .bhq section.pad.pad{padding-top:44px!important;padding-bottom:44px!important}html body .bhq section.hhero.hhero{padding-bottom:28px!important}html body .bhq .which .w{padding:18px 18px 20px!important}}
+html body .bhq .paper.paper p b,html body .bhq .paper.paper h2,html body .bhq .paper.paper h3,html body .bhq .paper.paper summary{color:#F3EDE0!important}
+html body .bhq .paper.paper p,html body .bhq .paper.paper details p{color:#CFC7B6!important}html body .bhq .paper.paper details{border-color:#3A3320!important;background:transparent!important}
+html body .bhq .paper.paper .labslip,html body .bhq .paper.paper .four .f,html body .bhq .paper.paper .sample,html body .bhq .paper.paper .bundle .it{background:linear-gradient(160deg,#1A1610,#0F0D0A)!important;border:1px solid rgba(255,199,74,.35)!important;color:#E9E2D3!important}
+html body .bhq .paper.paper .labslip .hd,html body .bhq .paper.paper .labslip .r{color:#E9E2D3!important;border-color:#3A3320!important}html body .bhq .paper.paper .labslip .r span:nth-child(1),html body .bhq .paper.paper .labslip .r span:nth-child(2),html body .bhq .paper.paper .labslip .hd span{color:#E9E2D3!important}
+html body .bhq .paper.paper .labslip .r span:nth-child(3){background:#16301F!important;color:#8FE0AE!important}html body .bhq .paper.paper .labslip .r.q span:nth-child(3){background:#3A2A0C!important;color:#FFC74A!important}
+html body .bhq .paper.paper .sample-grid>div,html body .bhq .paper.paper .sample .cite{background:transparent!important;border-color:#3A3320!important;color:#CFC7B6!important}html body .bhq .paper.paper .sample h4,html body .bhq .paper.paper .sample small,html body .bhq .paper.paper .bundle small{color:#FFC74A!important}
+html body .bhq .paper.paper .range>div{background:#241E12!important}html body .bhq .paper.paper .range span,html body .bhq .paper.paper .range b,html body .bhq .paper.paper .sample-top span,html body .bhq .paper.paper .bundle .pr{color:#F3EDE0!important}html body .bhq .paper.paper .labslip .ft{color:#A59C88!important}html body .bhq .paper.paper details a{color:#FFC74A!important}
+html body .bhq .sheet2 .wrap>*{min-width:0}html body .bhq .sheet2 img{width:100%;height:auto}@media(max-width:760px){html body .bhq .sheet2 .wrap{grid-template-columns:minmax(0,1fr)!important}html body .bhq .sheet2 img{max-width:300px!important}}
+html body .bhq .bundle .it:first-child .pr,html body .bhq .bundle .it:first-child p{font-size:0!important}html body .bhq .bundle .it:first-child .pr::after{content:"$37";font-size:32px}html body .bhq .bundle .it:first-child p::after{content:"7 systems, claim-checked, with a 90-day plan and 5 printable tools.";font-size:14.5px;line-height:1.5}
