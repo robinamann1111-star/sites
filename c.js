@@ -8,6 +8,7 @@ if(!ACC||navigator.webdriver||window!==top||/^(localhost|127\.)/.test(location.h
 var q=new URLSearchParams(location.search),low=function(v){return(v||"").toLowerCase().replace(/[^a-z0-9 _.-]/g,"").slice(0,40)};
 var page=location.pathname.replace(/^\/sites/,"").replace(/index\.html$/,"")||"/";
 var camp=low(q.get("utm_campaign")),med=low(q.get("utm_medium")),src=low(q.get("utm_source")||q.get("src")),from="";
+if(med=="operator_page"){camp=low(q.get("from"));med=src=""} /* the page writes this into its own address for the email form */
 var go=/^\/go\/([a-z]+)/.exec(page);if(go&&!camp){camp=go[1];med=med||"dm";src=src||(/FBAN|FBAV|FB_IAB|FBIOS/i.test(navigator.userAgent)?"facebook":"instagram")}
 if(camp||src)from=[src,med,camp].filter(Boolean).join(" ");
 else if(document.referrer){try{var h=new URL(document.referrer);from=h.host==location.host?"our page "+h.pathname.replace(/^\/sites/,""):h.host.replace(/^(www|l|lm|m)\./,"")}catch(e){}}
