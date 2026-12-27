@@ -89,3 +89,8 @@ html body .bhq .paper.paper .sample-grid>div,html body .bhq .paper.paper .sample
 html body .bhq .paper.paper .range>div{background:#241E12!important}html body .bhq .paper.paper .range span,html body .bhq .paper.paper .range b,html body .bhq .paper.paper .sample-top span,html body .bhq .paper.paper .bundle .pr{color:#F3EDE0!important}html body .bhq .paper.paper .labslip .ft{color:#A59C88!important}html body .bhq .paper.paper details a{color:#FFC74A!important}
 html body .bhq .sheet2 .wrap>*{min-width:0}html body .bhq .sheet2 img{width:100%;height:auto}@media(max-width:760px){html body .bhq .sheet2 .wrap{grid-template-columns:minmax(0,1fr)!important}html body .bhq .sheet2 img{max-width:300px!important}}
 html body .bhq .bundle .it:first-child .pr,html body .bhq .bundle .it:first-child p{font-size:0!important}html body .bhq .bundle .it:first-child .pr::after{content:"$37";font-size:32px}html body .bhq .bundle .it:first-child p::after{content:"7 systems, claim-checked, with a 90-day plan and 5 printable tools.";font-size:14.5px;line-height:1.5}
+/* 27 Dec: 30-day money-back guarantee shown next to every guide price, bundle saving in numbers */
+html body .bhq a.gc[href*="gumroad.com"] .fine::after{content:" 30-day money-back guarantee."}
+html body .bhq .gx-bundle::after{content:" $59 instead of $74."}
+html body .bhq .dhero .micro::after{content:" 30-day money-back guarantee."}
+html body .bhq .price+.ticks::after{content:"30-day money-back guarantee";flex-basis:100%;color:#FFC74A;font-weight:700}
