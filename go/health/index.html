@@ -10,9 +10,10 @@ if(!p.get("utm_source"))p.set("utm_source",/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)?"f
 if(!p.get("utm_medium"))p.set("utm_medium","dm");
 if(!p.get("utm_campaign"))p.set("utm_campaign",CAMP);
 if(!p.get("utm_content"))p.set("utm_content","bridge_instant");
+p.delete("sca_ref");p.set("sca_source",["utm_source","utm_medium","utm_campaign"].map(function(k){return p.get(k)}).join("-").toLowerCase().replace(/[^a-z0-9_-]+/g,"-").slice(0,60)); /* shows the word next to the order at Salianta */
 location.replace(BASE+(BASE.indexOf("?")<0?"?":"&")+p.toString());})();
 </script>
-<meta http-equiv="refresh" content="0;url=https://salianta.com/products/advanced-blend?sca_ref=7412359.hb3AEXAiQ6CD1&amp;utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=health&amp;utm_content=bridge_instant">
+<meta http-equiv="refresh" content="0;url=https://salianta.com/products/advanced-blend?sca_ref=7412359.hb3AEXAiQ6CD1&amp;utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=health&amp;utm_content=bridge_instant&amp;sca_source=instagram-dm-health">
 <style>html,body{margin:0;background:#0A0F1E}</style></head><body>
 <noscript><a href="https://salianta.com/products/advanced-blend?sca_ref=7412359.hb3AEXAiQ6CD1" style="color:#FFC74A;font:17px sans-serif">Continue</a></noscript>
 </body></html>
