@@ -1,5 +1,5 @@
 /* The card form (pay.js) for pages with an Operator Pack button. The guide pages load it themselves. */
-(function(){var me=document.currentScript;if(me&&document.querySelector("a[href*='/l/operator-pack']")){var s=document.createElement("script");s.src=me.src.replace(/c\.js.*$/,"pay.js?v=2");document.head.appendChild(s)}})();
+(function(){var me=document.currentScript;if(me&&document.querySelector("a[href*='/l/operator-pack']")){var s=document.createElement("script");s.src=me.src.replace(/c\.js.*$/,"pay.js?v=3");document.head.appendChild(s)}})();
 /* Counts visits and button clicks. No cookies, no names, nothing is stored on the visitor's device.
    ACC = GoatCounter account name. Empty = everything is off.
    Your own device: open any page once with ?me=1 and it is not counted (?me=0 counts again). */
