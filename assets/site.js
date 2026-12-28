@@ -20,7 +20,7 @@
     if(f.website&&f.website.value) return;
     var d=new FormData(f),lines=[];
     ['name','email','episode','handle','offer'].forEach(function(k){lines.push(k+': '+(d.get(k)||''));});
-    location.href='mailto:robin.amann1111@gmail.com?subject='+encodeURIComponent('Free clip request: '+(d.get('name')||''))+'&body='+encodeURIComponent(lines.join('\n'));
+    location.href='mailto:robin@hqstudio.agency?subject='+encodeURIComponent('Free clip request: '+(d.get('name')||''))+'&body='+encodeURIComponent(lines.join('\n'));
   });
 })();
 // card light follows the cursor (fine pointers only)
