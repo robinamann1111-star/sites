@@ -33,7 +33,7 @@ function open(a){
   foot.appendChild(document.createTextNode("Prefer PayPal? "));var g=el("a","","Pay at Gumroad");g.href=a.href;foot.appendChild(g);foot.appendChild(document.createTextNode(". Your files open right after you pay."));
   inn.appendChild(top);inn.appendChild(body);inn.appendChild(foot);box.appendChild(inn);document.body.appendChild(box);document.documentElement.style.overflow="hidden";document.addEventListener("keydown",key);x.focus();
   var mine=box,tags={},u=new URL(a.href);["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){if(u.searchParams.get(k))tags[k]=u.searchParams.get(k)});
-  slow(Promise.all([api("/session",{p:a.dataset.pay,tags:tags}),script()]),9000).then(function(r){
+  slow(Promise.all([api("/session",{p:a.dataset.pay,tags:tags,t:q.get("t")||undefined}),script()]),9000).then(function(r){
     if(box!=mine)return;var s=r[0];
     return slow(Stripe(s.pk).createEmbeddedCheckoutPage({fetchClientSecret:function(){return Promise.resolve(s.secret)},onComplete:function(){count("paid/"+a.dataset.pay,"paid");if(box==mine)done(s.id,body,foot,0)}}),9000).then(function(c){
       if(box!=mine){c.destroy();return}co=c;body.innerHTML="";c.mount(body);count("card-form/"+a.dataset.pay,"card form opened")})
