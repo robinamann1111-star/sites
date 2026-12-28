@@ -145,6 +145,7 @@ function start(imgs){
   // too slow for this device: draw fewer pixels
   if(dt<.5&&++frames>20){slow=slow*.95+dt*.05;if(slow>.030&&dpr>1&&frames>60){dpr=Math.max(1,dpr*.8);frames=0;slow=0;W=0}}
  };
- size();draw(target(),0,1);root.classList.add('live');requestAnimationFrame(frame);
+ // draw every kind of scene once behind the still picture, so nothing has to be prepared in the middle of the scroll
+ size();for(const p of[0,.42,.95])draw(p,0,1);draw(target(),0,1);root.classList.add('live');requestAnimationFrame(frame);
 }
 })();
