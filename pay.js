@@ -1,9 +1,9 @@
 /* Card form on our own page. A link with data-pay="longevity", or a Gumroad checkout link named in SHOP, opens it instead of leaving the page.
-   LIVE false = only with ?pay=1 in the address (tests). If anything fails, the link simply opens Gumroad as before. */
+   LIVE true = for everyone. LIVE false = only with ?pay=1 in the address (tests). If anything fails, the link simply opens Gumroad as before. */
 (function(){
 if(window.hqPay)return;window.hqPay=1;
 var SHOP={"longevity-protocol":"longevity","normal-labs":"thyroid","qzhju":"bundle","lab-decoder":"decoder","operator-pack":"pack"};
-var LIVE=false,PAY="https://pay.hqstudio.agency";
+var LIVE=true,PAY="https://pay.hqstudio.agency";
 var me=document.currentScript,q=new URLSearchParams(location.search);
 if(me&&me.dataset.api)PAY=me.dataset.api;
 if(!(LIVE||q.get("pay")=="1")||!window.fetch||!window.Promise)return;
