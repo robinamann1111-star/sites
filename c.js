@@ -12,8 +12,8 @@ var camp=low(q.get("utm_campaign")),med=low(q.get("utm_medium")),src=low(q.get("
 var fmt=low(q.get("utm_content")),post=(q.get("utm_term")||"").replace(/[^A-Za-z0-9_-]/g,"").slice(0,20);if(!/^(carousel|clip|aireel|reel|story|bio|mail)$/.test(fmt))fmt="";
 if(med=="operator_page"){camp=low(q.get("from"));med=src=""} /* the page writes this into its own address for the email form */
 var go=/^\/go\/([a-z]+)/.exec(page);if(go){camp=camp||go[1];med=med||"dm";src=src||(/FBAN|FBAV|FB_IAB|FBIOS/i.test(navigator.userAgent)?"facebook":"instagram")}
-if(camp||src)from=[src,med,camp,fmt,post].filter(Boolean).join(" ");
-else if(document.referrer){try{var h=new URL(document.referrer);from=h.host==location.host?"our page "+h.pathname.replace(/^\/sites/,""):h.host.replace(/^(www|l|lm|m)\./,"")}catch(e){}}
+if(camp||src)from=[src,med,camp,fmt,post].filter(Boolean).join("-").replace(/ /g,"-");
+else if(document.referrer){try{var h=new URL(document.referrer);from=h.host==location.host?"our-page"+h.pathname.replace(/^\/sites/,""):h.host.replace(/^(www|l|lm|m)\./,"")}catch(e){}}
 function send(p,t,ev){var u="https://"+ACC+".goatcounter.com/count?p="+encodeURIComponent(p)+"&t="+encodeURIComponent(t)+"&r="+encodeURIComponent(from)+(ev?"&e=true":"")+"&s="+screen.width+"&rnd="+Math.random().toString(36).slice(2,8);
 if(!(navigator.sendBeacon&&navigator.sendBeacon(u)))(new Image).src=u}
 window.hqCount=send;
