@@ -19,7 +19,7 @@ else if(document.referrer){try{var h=new URL(document.referrer);from=h.host==loc
 function send(p,t,ev){var u="https://"+ACC+".goatcounter.com/count?p="+encodeURIComponent(p)+"&t="+encodeURIComponent(t)+"&r="+encodeURIComponent(from)+(ev?"&e=true":"")+"&s="+screen.width+"&rnd="+Math.random().toString(36).slice(2,8);
 if(!(navigator.sendBeacon&&navigator.sendBeacon(u)))(new Image).src=u}
 window.hqCount=send;
-send(page,document.title);
+(function go(){if(window.hqHold&&!window.hqLate)return setTimeout(go,200);send(page,document.title)})();
 function click(e){if(e.type=="auxclick"&&e.button!=1)return;var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var u;try{u=new URL(a.href)}catch(x){return}
 var h=u.host,k=/gumroad\.com$/.test(h)?"buy":/buy\.stripe\.com$/.test(h)?"pay":/calendar\.google\.com$/.test(h)?"book":/beehiiv\.com$/.test(h)?"newsletter":/salianta\.com$/.test(h)?"shop":u.protocol=="mailto:"?"email":"";
 if(!k)return;

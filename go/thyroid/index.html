@@ -9,9 +9,9 @@ if(!p.get("utm_source"))p.set("utm_source",/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)?"f
 if(!p.get("utm_medium"))p.set("utm_medium","dm");
 if(!p.get("utm_campaign"))p.set("utm_campaign",CAMP);
 if(!p.get("utm_content"))p.set("utm_content","bridge_instant");
-location.replace(BASE+(BASE.indexOf("?")<0?"?":"&")+p.toString());})();
+var Q=(BASE.indexOf("?")<0?"?":"&")+p.toString()+location.hash,s=document.createElement("script"),n=0;function old(){if(!window.hqUp&&!n++){window.hqLate=1;location.replace(BASE+Q)}}/*hq-forward*/if(!/\.github\.io$/.test(location.hostname))return old();window.hqTo="https://hqstudio.agency/guides/normal-labs/"+Q;setTimeout(old,1200);s.onerror=s.onload=old;s.src="https://hqstudio.agency/fwd.js";document.head.appendChild(s);})();
 </script>
-<meta http-equiv="refresh" content="0;url=/sites/guides/normal-labs/?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=thyroid&amp;utm_content=bridge_instant">
+<noscript><meta http-equiv="refresh" content="0;url=/sites/guides/normal-labs/?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=thyroid&amp;utm_content=bridge_instant"></noscript>
 <style>html,body{margin:0;background:#0a0908}</style></head><body>
 <noscript><a href="/sites/guides/normal-labs/" style="color:#FFC74A;font:17px sans-serif">Continue</a></noscript>
 </body></html>
