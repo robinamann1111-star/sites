@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MOLT, jewellery that sheds its skin</title>
+<meta name="claude:search" content="Sample website by HQ Studio: a scrolling 3D page for the made-up jewellery brand MOLT, with a cuff you can turn and change.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sample page by HQ Studio. A black snake sheds its skin while you scroll and becomes a gold cuff you can turn and change.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5a81c">
+<link rel="preload" href="molt/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="molt/page.css">
+</head>
+<body>
+<div class="hqs">Sample page. MOLT is a made-up brand. <a href="/sites/#services">Made by HQ Studio<span>, see prices</span></a></div>
+
+<header class="nav">
+  <a class="logo" href="#top">MOLT</a>
+  <nav aria-label="Main">
+    <a href="#coil" data-shop>Coil cuff</a>
+    <a href="#collection">Collection</a>
+    <a href="#made">How it is made</a>
+  </nav>
+  <span class="bag" aria-live="polite">Bag <b id="count">0</b></span>
+</header>
+
+<main id="top">
+  <section class="track" id="track" aria-label="The snake sheds its skin">
+    <span class="anchor" id="coil"></span>
+    <div class="stage" id="stage">
+      <div class="bg green" id="bgGreen"></div>
+      <div class="bg bone" id="bgBone"></div>
+      <div class="ui back">
+        <h1 class="word" id="word">MOLT</h1>
+        <div class="cap gold" data-cap="gold">
+          <p class="big">Ours comes out gold.</p>
+          <p>Solid metal, modelled on the first hour after the old skin comes off.</p>
+        </div>
+      </div>
+      <picture class="poster" id="poster">
+        <source media="(max-aspect-ratio: 4/5)" srcset="molt/hero_phone.webp">
+        <img src="molt/hero_wide.webp" alt="A black snake looks straight at you">
+      </picture>
+      <canvas id="snake" aria-hidden="true"></canvas>
+
+      <div class="ui">
+        <div class="cap hero" data-cap="hero">
+          <p>Jewellery that sheds its skin.</p>
+          <a class="btn" href="#coil" data-shop>See the Coil cuff</a>
+        </div>
+        <div class="cap tight" data-cap="tight">
+          <p class="big">Every snake outgrows its&nbsp;skin.</p>
+        </div>
+        <div class="shop" data-cap="shop" id="shop">
+          <div class="turn" id="turn" role="slider" tabindex="0" aria-label="Turn the piece" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"><span>Drag to turn</span></div>
+          <form class="panel" id="panel">
+            <h2 id="name">Coil cuff</h2>
+            <p class="price"><span id="price">$1,850</span> <small id="picked">Yellow gold, emerald eyes, size M</small></p>
+            <fieldset><legend>Metal</legend>
+              <label><input type="radio" name="metal" value="gold" checked><i style="--a:#ffe9ae;--b:#b9791c"></i>Gold</label>
+              <label><input type="radio" name="metal" value="silver"><i style="--a:#ffffff;--b:#868d97"></i>Silver</label>
+              <label><input type="radio" name="metal" value="rose"><i style="--a:#ffd8c6;--b:#b4664a"></i>Rose</label>
+            </fieldset>
+            <fieldset><legend>Eyes</legend>
+              <label><input type="radio" name="stone" value="emerald" checked><i style="--a:#6df0b0;--b:#04401f"></i>Emerald</label>
+              <label><input type="radio" name="stone" value="ruby"><i style="--a:#ff7a84;--b:#4a0410"></i>Ruby</label>
+              <label><input type="radio" name="stone" value="diamond"><i style="--a:#ffffff;--b:#8d99ab"></i>Diamond</label>
+            </fieldset>
+            <fieldset class="size"><legend>Size</legend>
+              <label><input type="radio" name="size" value="S"><span>S</span></label>
+              <label><input type="radio" name="size" value="M" checked><span>M</span></label>
+              <label><input type="radio" name="size" value="L"><span>L</span></label>
+            </fieldset>
+            <button class="btn dark" type="submit" id="add">Add to bag</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="collection" id="collection">
+    <h2>Three skins, one&nbsp;snake</h2>
+    <div class="pieces">
+      <a class="piece p1" href="#coil" data-shop data-piece="coil" data-metal="gold" data-stone="emerald"><img src="molt/piece_coil.webp" alt="Gold snake cuff with emerald eyes" loading="lazy" width="1200" height="1200"><span><b>Coil cuff</b> $1,850</span></a>
+      <a class="piece p2" href="#coil" data-shop data-piece="spiral" data-metal="silver" data-stone="ruby"><img src="molt/piece_spiral.webp" alt="Silver snake wound into a tall spiral, ruby eyes" loading="lazy" width="1000" height="1250"><span><b>Spiral ring</b> $480</span></a>
+      <a class="piece p3" href="#coil" data-shop data-piece="drop" data-metal="rose" data-stone="diamond"><img src="molt/piece_drop.webp" alt="Rose gold snake hanging in a long curve, diamond eyes" loading="lazy" width="1000" height="1250"><span><b>Drop earring</b> $1,100</span></a>
+    </div>
+  </section>
+
+  <section class="made" id="made">
+    <img src="molt/macro.webp" alt="Black scales turning into gold scales, very close" loading="lazy" width="2000" height="1000">
+    <div class="steps">
+      <h2>From skin to&nbsp;metal</h2>
+      <dl>
+        <div><dt>Cut</dt><dd>Every scale is cut into wax by hand, from the snout to the tip of the tail.</dd></div>
+        <div><dt>Cast</dt><dd>The wax melts away and metal takes its place, one piece at a time.</dd></div>
+        <div><dt>Set</dt><dd>Two stones go in last. That is the moment it looks back at you.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="ours">
+    <p class="big">This shop does not exist. Yours could look like&nbsp;this.</p>
+    <a class="btn" href="/sites/#services">See website prices</a>
+  </section>
+</main>
+
+<footer>
+  <span>MOLT is a made-up brand. Nothing on this page is for sale.</span>
+  <nav aria-label="Legal"><a href="/sites/legal-notice/">Legal notice</a><a href="/sites/terms/">Terms</a><a href="/sites/privacy/">Privacy</a></nav>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="molt/three.js" defer></script>
+<script src="molt/snake.js" defer></script>
+<script src="molt/page.js" defer></script>
+<script data-hq-count src="../c.js" defer></script>
+</body>
+</html>
