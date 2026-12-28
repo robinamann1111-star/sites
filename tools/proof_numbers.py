@@ -3,6 +3,7 @@
 Weekly update, from the PC or from a cloud copy of this repo:
   python tools/proof_numbers.py --followers 210529 --views 5410201 --date 2026-12-27 --push
 Followers and views: Instagram insights of @biohackinghq_, last 30 days. Both are rounded down.
+The panel "Our page in numbers" (id="numbers" in index.html) is a dated snapshot with its own period, this script leaves it alone.
 One post: --post DGV-PIPonJK=3200000 (can be repeated). Without numbers it only writes the saved ones into the page.
 """
 import argparse, datetime, json, pathlib, re, subprocess
@@ -36,7 +37,7 @@ if __name__ == '__main__':
     if a.push: git('pull', '-q', '--rebase', '--autostash')
     d = json.loads(DATA.read_text(encoding='utf-8'))
     if a.followers: d['followers'] = f'{a.followers // 1000 * 1000:,}'
-    if a.views: d['views'] = f'{a.views // 100000 / 10:g} million'
+    if a.views: d['views'] = f'{a.views // 10000 / 100:g} million'
     if a.date:
         t = datetime.date.fromisoformat(a.date); d['date'] = f'{t.day} {t:%B %Y}'
     for x in a.post:
