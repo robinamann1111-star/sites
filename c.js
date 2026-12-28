@@ -2,7 +2,7 @@
    ACC = GoatCounter account name. Empty = everything is off.
    Your own device: open any page once with ?me=1 and it is not counted (?me=0 counts again). */
 (function(){
-var ACC="";
+var ACC="hqstudio";
 try{var m=/[?&]me=([01])/.exec(location.search);if(m)m[1]=="1"?localStorage.setItem("hq_me","1"):localStorage.removeItem("hq_me");if(localStorage.getItem("hq_me"))return}catch(e){}
 if(!ACC||navigator.webdriver||window!==top||/^(localhost|127\.)/.test(location.hostname))return;
 var q=new URLSearchParams(location.search),low=function(v){return(v||"").toLowerCase().replace(/[^a-z0-9 _.-]/g,"").slice(0,40)};
