@@ -32,7 +32,7 @@ h1 span{color:var(--gold)}
 .cal iframe{display:block;width:100%;height:1180px;border:0}
 .alt{text-align:center;font-size:14px;color:var(--c50);margin-top:12px}
 .alt a{color:var(--gold);font-weight:700}
-.svc{margin:0 0 22px;padding:18px;border:1px solid var(--c12);border-radius:16px;background:var(--ch)}.svc b{display:block;margin-bottom:12px}#sv{display:flex;flex-wrap:wrap;gap:8px}#sv button{min-height:44px;padding:0 15px;border-radius:999px;border:1px solid var(--c12);background:none;color:var(--cream);font:600 15px Inter,sans-serif;cursor:pointer;transition:.2s}#sv button:hover{border-color:var(--gold)}#sv button[aria-pressed=true]{background:var(--gold);color:var(--bk);border-color:var(--gold)}#sm{margin-top:12px;color:var(--c70);font-size:15px}
+.svc[hidden],.cal[hidden],.alt[hidden]{display:none}.svc{margin:0 0 22px;padding:14px 0 0;border:1px solid var(--c12);border-radius:16px;background:var(--ch)}.svc b{display:block;margin-bottom:12px}#sv{display:flex;flex-wrap:wrap;gap:8px}#sv button{min-height:44px;padding:0 15px;border-radius:999px;border:1px solid var(--c12);background:none;color:var(--cream);font:600 15px Inter,sans-serif;cursor:pointer;transition:.2s}#sv button:hover{border-color:var(--gold)}#sv button[aria-pressed=true]{background:var(--gold);color:var(--bk);border-color:var(--gold)}#sm{margin-top:12px;color:var(--c70);font-size:15px}
 footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--c06);font-size:13.5px;color:var(--c50);display:flex;gap:18px;flex-wrap:wrap}
 footer a{text-decoration:none;color:var(--c70)}footer a:hover{color:var(--gold)}
 @media (min-width:720px){main{padding-top:40px}.cal iframe{height:760px}}
@@ -48,14 +48,11 @@ footer a{text-decoration:none;color:var(--c70)}footer a:hover{color:var(--gold)}
   <div><span><b>On the call:</b> which package fits, what you get and when it is done.</span></div>
   <div><span><b>After the call:</b> you get one agreement and one payment link by email. You decide in your own time.</span></div>
 </div>
-<div class="svc"><b>What is the call about?</b><div id="sv"></div><p id="sm"></p></div>
-<a class="cta" href="#book">Pick a time</a>
+<div class="svc" id="bqd" hidden></div>
 <div class="cal" id="book"><iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3jWFp2vVOFpk4O0xdMPQ9IYnZLvvmfIMZ0RP7wVL6QBv8P8sAJlg5Q2ZZ7FHvhHcrPhMAwgNXv?gv=true" title="Book a 20-min Clips &amp; Partnerships call" loading="lazy"></iframe></div>
 <p class="alt">Calendar not loading? <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3jWFp2vVOFpk4O0xdMPQ9IYnZLvvmfIMZ0RP7wVL6QBv8P8sAJlg5Q2ZZ7FHvhHcrPhMAwgNXv" target="_blank" rel="noopener">Open the booking page</a></p>
 <footer><a href="/sites/">HQ Studio</a><a href="/sites/terms/">Terms</a><a href="/sites/legal-notice/">Legal notice</a><a href="/sites/privacy/">Privacy</a><a href="mailto:robin@hqstudio.agency?subject=Call">Email Robin</a><a href="https://www.instagram.com/biohackinghq_/" target="_blank" rel="noopener">@biohackinghq_</a></footer>
-</main><script>
-(()=>{const S={ads:'Videos and ads',instagram:'Instagram',website:'Website or shop',funnel:'Landing page',setup:'AI setup',brand:'Ad on Biohacking HQ',other:'Other'};
-const f=(new URL(location.href).searchParams.get('from')||'').toLowerCase(),M=[['setup','setup'],['website','website'],['shop','website'],['ads','ads'],['creative','ads'],['clip','ads'],['pilot','ads'],['insta','instagram'],['organic','instagram'],['landing','funnel'],['funnel','funnel'],['partner','brand'],['campaign','brand'],['whitelist','brand']];
-let k=(M.find(m=>f.includes(m[0]))||[])[1];const b=document.getElementById('sv'),t=document.getElementById('sm');
-const d=()=>{[...b.children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k));t.textContent=k?'Good. Pick a time below. In the last field of the form, write "'+S[k]+'", so Robin can prepare the right example.':'Choose one, then pick a time below.'};
-for(const i in S){const x=document.createElement('button');x.type='button';x.dataset.k=i;x.textContent=S[i];x.onclick=()=>{k=i;d()};b.append(x)}d()})()</script><script src="/sites/ui.js?v=3"></script><script data-hq-count src="../c.js" defer></script></body></html>
+</main><script src="/sites/brief.js?v=1"></script><script>
+(()=>{if(!window.HQB)return;const f=(new URL(location.href).searchParams.get('from')||'').toLowerCase(),M=[['setup','setup'],['website','website'],['shop','website'],['ads','ads'],['creative','ads'],['clip','ads'],['pilot','ads'],['insta','instagram'],['organic','instagram'],['landing','landing'],['funnel','landing'],['partner','partner'],['campaign','partner'],['whitelist','partner']],
+b=document.getElementById('bqd'),c=[document.getElementById('book'),document.querySelector('.alt')];b.hidden=false;c.forEach(x=>x.hidden=true);
+HQB(b,{k:(M.find(m=>f.includes(m[0]))||[])[1],from:f||'booking page',done:()=>{c.forEach(x=>x.hidden=false)}})})()</script><script src="/sites/ui.js?v=3"></script><script data-hq-count src="../c.js" defer></script></body></html>
