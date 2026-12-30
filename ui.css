@@ -21,3 +21,12 @@ details::details-content{height:0;overflow:clip;transition:height .32s cubic-bez
 @media(max-width:700px){.un span a:not(.ub){display:none}.un>div{height:56px}.dc{padding:10px 12px;margin:0 -12px 8px}.qa.qa{margin-inline:-12px}.qa::before{left:12px;right:12px}.qa.qa>summary{padding:14px 12px}.qa.qa>:not(summary){padding-inline:12px}}
 @media(prefers-reduced-motion:reduce){.ui.ui,.ui.ui *,.ui::after,details::details-content{transition:none!important}.ui.on.on,.ui.dn.dn{translate:none!important;scale:none!important}}
 @media print{.un{display:none}.dc{padding:0;margin:0}}
+/* links in the bar on top: they move like "Book a call"; .nb is the glow that glides from link to link (ui.js) */
+nav .l{position:relative;gap:2px!important}.un span{position:relative;gap:4px}nav .l a,.un span a:not(.ub){position:relative;z-index:1;padding:9px 12px;border-radius:11px;white-space:nowrap}
+:is(nav .l a,.un span a:not(.ub),nav .np,nav .logo,.un .ul){transition:scale .22s cubic-bezier(.2,1.4,.4,1),translate .22s cubic-bezier(.2,1.4,.4,1),color .2s,filter .2s}
+nav .l a[aria-current]{color:#cbb9ff}
+.nb{position:absolute;z-index:0;left:0;top:0;border-radius:11px;opacity:0;pointer-events:none;background:linear-gradient(180deg,#3a2c78,#241b4d);box-shadow:inset 0 0 0 1px #7a5ae0,0 12px 28px -14px #9474ff;transition:translate .32s cubic-bezier(.2,1.1,.3,1),width .32s cubic-bezier(.2,1.1,.3,1),opacity .2s,box-shadow .2s,background .2s}.nb.on{opacity:1}.nb.at{background:#1a1533;box-shadow:inset 0 0 0 1px #3b3168}
+@media(hover:hover){:is(nav .l a,.un span a:not(.ub),nav .np):hover{color:#fff;scale:1.05;translate:0 -1px}:is(nav .logo,.un .ul):hover{scale:1.06;filter:brightness(1.15)}}
+:is(nav .l a,.un span a,nav .np,nav .logo,.un .ul):active{scale:.95!important}
+@media(max-width:999px){nav .l a{padding-inline:8px}}
+@media(prefers-reduced-motion:reduce){.nb,:is(nav .l a,.un span a,nav .np,nav .logo,.un .ul){transition:none!important;scale:none!important;translate:none}.nb{translate:var(--t)}}
