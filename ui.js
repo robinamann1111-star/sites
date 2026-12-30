@@ -1,6 +1,6 @@
 /* The same movement for every box on every page. Mouse: the box under the pointer. Phone: the box in the middle of the screen, and a press under the finger. With "reduce motion" only the colour changes. Look: ui.css */
 (function(){
-var D=document,BOX='.win,.card,.bt,#exd>summary,.tir,.ff,.steps>div,.pg,.hc,.stk,.bill,.quiz,.rq,.job,.it,.pc,.tr>.t,.buy,.desk,.step,.rk,.svc,.wel>li,#R .row,.hqr-c,.hqr-q,.box',
+var D=document,BOX='.win,.card,.bt,.rap,#exd>summary,.tir,.ff,.steps>div,.pg,.hc,.stk,.bill,.quiz,.rq,.job,.it,.pc,.tr>.t,.buy,.desk,.step,.rk,.svc,.wel>li,#R .row,.hqr-c,.hqr-q,.box',
 MED='.vid figure,.ia>button,.fx>a,.p5>a,.pgp>a,.v,.lf button',ROW='#faq details,.q details,.dc,tbody>tr',ALL=BOX+','+MED+','+ROW;
 /* long texts (terms, privacy, legal notice): each point becomes one row; not a word changes */
 var m=D.querySelector('main[data-doc]');if(m){var g=null,heads=m.querySelectorAll(':scope>h2,:scope>h3').length>2;[].slice.call(m.children).forEach(function(e){
