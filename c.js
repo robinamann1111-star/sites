@@ -1,5 +1,5 @@
 /* The card form (pay.js) for pages with an Operator Pack button. The guide pages load it themselves. */
-(function(){var me=document.currentScript;if(me&&document.querySelector("a[href*='/l/operator-pack']")){var s=document.createElement("script");s.src=me.src.replace(/c\.js.*$/,"pay.js?v=3");document.head.appendChild(s)}})();
+(function(){var me=document.currentScript;if(me&&document.querySelector("a[href*='/l/operator-pack']")){var s=document.createElement("script");s.src=me.src.replace(/c\.js.*$/,"pay.js?v=4");document.head.appendChild(s)}})();
 /* Counts visits and button clicks. No cookies, no names, nothing is stored on the visitor's device.
    ACC = GoatCounter account name. Empty = everything is off.
    Your own device: open any page once with ?me=1 and it is not counted (?me=0 counts again). */
@@ -28,7 +28,7 @@ if(k=="pay"){ /* Stripe payment link: the order shows where the buyer came from 
 u.searchParams.set("client_reference_id",((from||"direct")+"_on_"+(page.replace(/^\/|\/$/g,"")||"home")).replace(/[^A-Za-z0-9_-]+/g,"-").slice(0,200));a.href=u.href}
 if(!k)return;
 if(k=="buy"&&/\/l\/(5TestsFreeGuide|longevity)$/.test(u.pathname))k="free";
-var id=k=="buy"||k=="pay"||k=="free"?"/"+u.pathname.split("/").filter(Boolean).pop():"",t=(a.innerText||"").replace(/\s+/g," ").trim().slice(0,60);
+var id=k=="buy"||k=="pay"||k=="free"?"/"+u.pathname.split("/").filter(Boolean)[/^\/l\//.test(u.pathname)?1:0]:"",t=(a.innerText||"").replace(/\s+/g," ").trim().slice(0,60);
 send(k+id+" from "+page,k+": "+t,1)}
 addEventListener("click",click,true);addEventListener("auxclick",click,true);
 })();
