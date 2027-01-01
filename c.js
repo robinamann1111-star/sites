@@ -1,5 +1,5 @@
 /* The card form (pay.js) for pages with an Operator Pack button. The guide pages load it themselves. */
-(function(){var me=document.currentScript;if(me&&document.querySelector("a[href*='/l/operator-pack']")){var s=document.createElement("script");s.src=me.src.replace(/c\.js.*$/,"pay.js?v=4");document.head.appendChild(s)}})();
+(function(){var me=document.currentScript;if(me&&document.querySelector("a[href*='/l/operator-pack']")){var s=document.createElement("script");s.src=me.src.replace(/c\.js.*$/,"pay.js?v=5");document.head.appendChild(s)}})();
 /* Counts visits and button clicks. No cookies, no names.
    ACC = GoatCounter account name. Empty = everything is off.
    Visitors in Europe are asked first (the box at the bottom). Nothing is sent before they say yes, and No is as easy as Yes.
@@ -29,8 +29,8 @@ function keep(a){try{localStorage.setItem(KEY,JSON.stringify({a:a,t:Date.now()})
 /* Europe by the clock of the device, so no address is looked up. A clock that says nothing (UTC) is asked too. */
 function europe(){var z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
 return !z||/^(Europe|Arctic)\/|^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe|Faeroe)$|^Asia\/(Nicosia|Famagusta)$|^Africa\/Ceuta$|^America\/(Martinique|Guadeloupe|Cayenne|Marigot|St_Barthelemy)$|^Indian\/(Reunion|Mayotte)$|^(Etc\/|UTC$|GMT|UCT$|Universal$|Zulu$|CET$|MET$|EET$|WET$|GB)/.test(z)}
-function yes(){if(mine)return;ok=1;window.hqCount=send;if(!sent){sent=1;(function go(){if(window.hqHold&&!window.hqLate)return setTimeout(go,200);if(ok)send(page,document.title)})()}}
-function no(){ok=0;window.hqCount=null}
+function yes(){window.hqNo=0;if(mine)return;ok=1;window.hqCount=send;if(!sent){sent=1;(function go(){if(window.hqHold&&!window.hqLate)return setTimeout(go,200);if(ok)send(page,document.title)})()}}
+function no(){ok=0;window.hqNo=1;window.hqCount=null}
 var box;
 function ask(byHand){
 if(box)return;var last=document.activeElement,host=box=document.createElement("div"),r=host.attachShadow?host.attachShadow({mode:"open"}):host;host.id="hq-ask";
@@ -41,20 +41,20 @@ var b=r.querySelector(".b"),B=r.querySelectorAll("button"),timer;r.querySelector
 function end(a){keep(a);a?yes():no();clearInterval(timer);removeEventListener("scroll",place);host.remove();box=null;if(byHand&&last&&last.focus)last.focus()}
 B[0].onclick=function(){end(0)};B[1].onclick=function(){end(1)};
 /* never on top of the buy bar at the bottom of a page */
-function place(){var up=0;if(innerWidth<760)[].forEach.call(document.querySelectorAll(".bar,.dock"),function(e){var s=getComputedStyle(e),c=e.getBoundingClientRect();if(s.position=="fixed"&&s.display!="none"&&c.height&&c.top<innerHeight-4)up=Math.max(up,innerHeight-c.top)});b.style.bottom=up?up+10+"px":""}
+function place(){var up=0;[].forEach.call(document.querySelectorAll(".bar,.dock"),function(e){var s=getComputedStyle(e),c=e.getBoundingClientRect();if(s.position=="fixed"&&s.display!="none"&&c.height&&c.top<innerHeight-4)up=Math.max(up,innerHeight-c.top)});b.style.bottom=up?up+10+"px":""}
 document.body.appendChild(host);place();timer=setInterval(place,400);addEventListener("scroll",place,{passive:true});if(byHand)b.focus()}
 function ready(f){document.readyState=="loading"?addEventListener("DOMContentLoaded",f):f()}
 var old=saved(),eu=europe(),jump=/^\/go\/./.test(page);
-if(old===1||(old===null&&!eu))yes();
+if(old===1||(old===null&&!eu))yes();else if(old===0)window.hqNo=1; /* after a No the order does not say where the buyer came from */
 /* the /go/ pages leave at once, so there is no box on them */
 if(!jump)ready(function(){
-[].forEach.call(document.querySelectorAll("footer a[href*='/privacy/'],.back a[href*='/privacy/']"),function(a){var s=document.createElement("a");s.href="#cookies";s.textContent="Cookie settings";s.setAttribute("style",a.getAttribute("style")||"");s.className=a.className;s.onclick=function(e){e.preventDefault();ask(1)};if(a.nextSibling&&a.nextSibling.nodeType==3&&/·/.test(a.nextSibling.data))a.after(" · ",s);else if(a.previousSibling&&a.previousSibling.nodeType==3&&/·/.test(a.previousSibling.data))a.after(" · ",s);else a.after(s)});
+[].filter.call(document.querySelectorAll("a[href*='/privacy/']"),function(a){return a.textContent.trim()=="Privacy"}).slice(-1).forEach(function(a){var s=document.createElement("a");s.href="#cookies";s.textContent="Cookie settings";s.setAttribute("style",a.getAttribute("style")||"");s.className=a.className;s.onclick=function(e){e.preventDefault();ask(1)};if(a.nextSibling&&a.nextSibling.nodeType==3&&/·/.test(a.nextSibling.data))a.after(" · ",s);else if(a.previousSibling&&a.previousSibling.nodeType==3&&/·/.test(a.previousSibling.data))a.after(" · ",s);else a.after(s)});
 if((old===null&&eu&&!mine)||/[?&]ask=1/.test(location.search)){if(!window.hqHold||window.hqLate)ask();else setTimeout(function(){if(window.hqLate)ask()},1500)}});
 function click(e){if(e.type=="auxclick"&&e.button!=1)return;var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var u;try{u=new URL(a.href)}catch(x){return}
 var h=u.host,k=/gumroad\.com$/.test(h)?"buy":/buy\.stripe\.com$/.test(h)?"pay":/calendar\.google\.com$/.test(h)?"book":/beehiiv\.com$/.test(h)?"newsletter":/(salianta|trysemera)\.com$/.test(h)?"shop":u.protocol=="mailto:"?"email":"";
-if(h==location.host&&q.get("utm_source")&&!u.searchParams.has("utm_source")&&u.pathname!=location.pathname){ /* the source goes along to our next page */
+if(!window.hqNo&&h==location.host&&q.get("utm_source")&&!u.searchParams.has("utm_source")&&u.pathname!=location.pathname){ /* the source goes along to our next page */
 ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(n){if(q.get(n))u.searchParams.set(n,q.get(n))});a.href=u.href}
-if(k=="pay"){ /* Stripe payment link: the order shows where the buyer came from */
+if(k=="pay"&&!window.hqNo){ /* Stripe payment link: the order shows where the buyer came from */
 u.searchParams.set("client_reference_id",((from||"direct")+"_on_"+(page.replace(/^\/|\/$/g,"")||"home")).replace(/[^A-Za-z0-9_-]+/g,"-").slice(0,200));a.href=u.href}
 if(!k||!ok)return;
 if(k=="buy"&&/\/l\/(5TestsFreeGuide|longevity)$/.test(u.pathname))k="free";

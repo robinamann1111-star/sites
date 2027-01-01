@@ -50,7 +50,7 @@ function open(a){
   top.appendChild(el("span","","Secure payment"));top.appendChild(x);body.appendChild(el("p","hqp-w","Opening the payment form..."));
   foot.appendChild(document.createTextNode("Prefer PayPal? "));var g=el("a","","Pay at Gumroad");g.href=a.href;foot.appendChild(g);var no=el("span","","");foot.appendChild(no);foot.appendChild(document.createTextNode(". Your files open right after you pay."));
   inn.appendChild(top);inn.appendChild(body);inn.appendChild(foot);box.appendChild(inn);document.body.appendChild(box);document.documentElement.style.overflow="hidden";document.addEventListener("keydown",key);x.focus();
-  var mine=box,tags={},u=new URL(a.href);["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){if(u.searchParams.get(k))tags[k]=u.searchParams.get(k)});
+  var mine=box,tags={},u=new URL(a.href);["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){if(!window.hqNo&&u.searchParams.get(k))tags[k]=u.searchParams.get(k)});
   var m=EXTRA||q.get("extra")=="1"?MORE[a.dataset.pay]:null,tick,row,want=false,have=false,cur,over;
   function ask(){return api("/session",{p:a.dataset.pay,tags:tags,extra:want||undefined,old:cur,t:q.get("t")||undefined})}
   function name(){return a.dataset.pay+(have?"+"+m.key:"")}
