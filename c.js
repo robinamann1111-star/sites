@@ -3,7 +3,7 @@
 /* Counts visits and button clicks. No cookies, no names.
    ACC = GoatCounter account name. Empty = everything is off.
    Visitors in Europe are asked first (the box at the bottom). Nothing is sent before they say yes, and No is as easy as Yes.
-   Everyone can change the answer with "Cookie settings" next to the Privacy link. The answer stays on the device for 180 days (hq_ok).
+   Everyone can change the answer with "Cookie settings" next to the Privacy link. The answer stays on the device (hq_ok); Europe is asked again after 180 days.
    Anything new that counts or advertises (Meta pixel, Google) has to start inside yes(), never before.
    Your own device: open any page once with ?me=1 and it is not counted (?me=0 counts again). See the box: ?ask=1. */
 (function(){
@@ -24,7 +24,7 @@ function send(p,t,ev){var u="https://"+ACC+".goatcounter.com/count?p="+encodeURI
 if(!(navigator.sendBeacon&&navigator.sendBeacon(u)))(new Image).src=u}
 /* --- The question --- */
 var KEY="hq_ok",ok=0,sent=0;
-function saved(){try{var s=JSON.parse(localStorage.getItem(KEY));return s&&Date.now()-s.t<180*864e5?s.a:null}catch(e){return null}}
+function saved(){try{var s=JSON.parse(localStorage.getItem(KEY));return s&&(Date.now()-s.t<180*864e5||(s.a===0&&!europe()))?s.a:null}catch(e){return null}}
 function keep(a){try{localStorage.setItem(KEY,JSON.stringify({a:a,t:Date.now()}));return 1}catch(e){return 0}}
 /* Europe by the clock of the device, so no address is looked up. A clock that says nothing (UTC) is asked too. */
 function europe(){var z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
