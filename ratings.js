@@ -54,7 +54,7 @@ document.querySelectorAll("[data-ratings]").forEach(function(box){
   if(p=="agency"){if(!CLIENTS.length)return;agency(box,to);return}
   load(p).then(function(r){
     if(!r.count)return;css();
-    var t=el("p","hqr-t");t.appendChild(stars(r.average));t.appendChild(document.createTextNode(r.average+" of 5, "+r.count+" ratings"));to.appendChild(t);
+    var t=el("p","hqr-t");t.appendChild(stars(r.average));t.appendChild(document.createTextNode(r.average+" of 5, "+r.count+(r.count==1?" rating":" ratings")));to.appendChild(t);
     r.said.slice(0,6).forEach(function(q){to.appendChild(quote(q))});
     to.appendChild(el("p","hqr-n","Only buyers can rate, with the link from their order. Every rating counts in the average. We read each comment first, then show the newest ones, good or bad, if the buyer allowed it. We leave one out only if it promises a medical result, insults someone or names private details."));
     box.hidden=false
@@ -62,6 +62,6 @@ document.querySelectorAll("[data-ratings]").forEach(function(box){
 });
 document.querySelectorAll("[data-stars]").forEach(function(line){
   if(line.dataset.stars=="agency"){var n=CLIENTS.length;if(!n)return;css();var v=mean(),k=el("a","",v+" of 5, "+n+" client rating"+(n>1?"s":""));k.href="#clients";line.classList.add("hqr-l");line.appendChild(stars(v));line.appendChild(k);line.hidden=false;return}
-  load(line.dataset.stars).then(function(r){if(!r.count)return;css();line.classList.add("hqr-l");line.appendChild(stars(r.average));var a=el("a","",r.average+" of 5, "+r.count+" ratings");a.href="#ratings";line.appendChild(a);line.hidden=false}).catch(function(){})
+  load(line.dataset.stars).then(function(r){if(!r.count)return;css();line.classList.add("hqr-l");line.appendChild(stars(r.average));var a=el("a","",r.average+" of 5, "+r.count+(r.count==1?" rating":" ratings"));a.href="#ratings";line.appendChild(a);line.hidden=false}).catch(function(){})
 });
 })();
