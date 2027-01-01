@@ -4,7 +4,7 @@
 :root{--si:#e9eeec;--mi:#8fd6a8;--gr:#18c648;--ua:#8fd6a8;--ug:#18c648;--hv:var(--mi);--l1:#2f5a3d;--l2:#18c64824;--l3:#0b110d;--l4:var(--mi);--rim:linear-gradient(180deg,#e9eeec,#8fd6a8 52%,#18c648)}
 html ::selection{background:#8fd6a8;color:#06130a}html :focus-visible{outline-color:#8fd6a8}
 /* logo and big words */
-html .logo i{width:30px;height:30px;margin:-4px 9px -4px 0;border-radius:50%;background:url(logo.svg?v=2) center/100% 100% no-repeat;vertical-align:middle}
+html .logo i{width:30px;height:30px;margin:-4px 9px -4px 0;border-radius:50%;background:url(logo.svg?v=3) center/100% 100% no-repeat;vertical-align:middle}
 html .sv{background:linear-gradient(180deg,#fff 22%,#d5e6db 46%,#8fdba7 72%,#3fd06a 96%);background-size:100% 100%;-webkit-background-clip:text;background-clip:text;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:none}
 /* buttons: dark words on silver to green */
 html .btn:not(.gh):not(.q){color:#06130a;background:linear-gradient(180deg,#fff,#dcebe1 42%,#86dea2);box-shadow:0 1px 0 #fff inset,0 18px 46px -20px #18c6488c}
@@ -14,12 +14,12 @@ html :is(.job[aria-pressed=true],.tb[aria-selected=true],.sb[aria-selected=true]
 html :is(.pt[aria-selected=true],.ex button[aria-pressed=true],.hc[aria-expanded=true]){border-color:#8fd6a8;background:#12241a}
 html .yw{background:linear-gradient(180deg,#fff,#b9e8c8);color:#06130a}
 /* ground light */
-html .hero:before{background:radial-gradient(ellipse 60% 80% at 50% 35%,#14301e 0,#070708 72%)}
-html .win{background:radial-gradient(ellipse at 50% 0,#173323,#0a0d0b 62%) padding-box,linear-gradient(180deg,#e9eeecb3,#18c648) border-box;border-color:transparent}
+html .hero:before{background:radial-gradient(ellipse 60% 80% at 50% 35%,#0c1811 0,#070708 72%)}
+html .win{background:radial-gradient(ellipse at 50% 0,#0f1c14,#0a0d0b 62%) padding-box,linear-gradient(180deg,#e9eeecb3,#18c648) border-box;border-color:transparent}
 html .wb{background:#0e1410;border-color:#1f3227}html .wb i{background:var(--si)}html .wb i+i{background:var(--mi)}html .wb i+i+i{background:var(--gr)}
-html .buy,html #pack .buy{background:radial-gradient(ellipse 80% 140% at 100% 0,#1a3d28,#0b100d 70%) padding-box,linear-gradient(180deg,#e9eeecb3,#18c648) border-box;border-color:transparent}
-html .hc:not([aria-expanded=true]){background:radial-gradient(260px circle at 20% 0,#183425,#0d110f 72%) padding-box,linear-gradient(180deg,#c9d6ce80,#18c64880) border-box;border-color:transparent}
-html .end{background:radial-gradient(ellipse 60% 90% at 50% 100%,#14331f,#070708)}
+html .buy,html #pack .buy{background:radial-gradient(ellipse 80% 140% at 100% 0,#11251a,#0b100d 70%) padding-box,linear-gradient(180deg,#e9eeecb3,#18c648) border-box;border-color:transparent}
+html .hc:not([aria-expanded=true]){background:radial-gradient(260px circle at 20% 0,#101d16,#0d110f 72%) padding-box,linear-gradient(180deg,#c9d6ce80,#18c64880) border-box;border-color:transparent}
+html .end{background:radial-gradient(ellipse 60% 90% at 50% 100%,#0c1911,#070708)}
 /* rings and small marks */
 html .steps b:before{border-color:transparent;background:linear-gradient(#0d0e11,#0d0e11) padding-box,var(--rim) border-box}
 html .hc svg{stroke:#bfeacc}html :is(.hc em,.stk em){background:#18c6482e;color:#d9f5e1}
